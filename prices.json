@@ -354,20 +354,11 @@
     "uah": 27400,
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-jackery-explorer-1000-v2-21-0001-000221/",
     "shop": "OpenShop",
-    "status": "unknown",
+    "status": "in_stock",
     "date": "2026-11-29",
     "availabilityCheckedOn": "2026-11-29",
     "availabilitySourceAge": "копія за день перевірки",
     "history": [
-      {
-        "uah": 27400,
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-jackery-explorer-1000-v2-21-0001-000221/",
-        "shop": "OpenShop",
-        "status": "in_stock",
-        "date": "2026-11-29",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      },
       {
         "uah": 40613,
         "shop": "Akslab",
@@ -376,8 +367,7 @@
         "status": "in_stock",
         "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
       }
-    ],
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну."
+    ]
   },
   "Jackery|Explorer 1000 (EU)": {
     "uah": 22140,
@@ -522,100 +512,44 @@
     "shop": "OpenShop / Карамба",
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-240-v2/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "warrantyMonths": 12,
     "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 13099,
-        "shop": "OpenShop / Карамба",
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-240-v2/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "warrantyMonths": 12,
-        "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "Jackery|Explorer 500 v2": {
     "uah": 15999,
     "shop": "OpenShop / Карамба",
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-500-v2-21-0001-000275/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "warrantyMonths": 12,
     "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 15999,
-        "shop": "OpenShop / Карамба",
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-500-v2-21-0001-000275/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "warrantyMonths": 12,
-        "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "Jackery|Explorer 2000 v2": {
     "uah": 43099,
     "shop": "OpenShop / Карамба",
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-2000-v2-21-0001-000267/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "warrantyMonths": 12,
     "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 43099,
-        "shop": "OpenShop / Карамба",
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-2000-v2-21-0001-000267/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "warrantyMonths": 12,
-        "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "Jackery|Explorer 3000 v2": {
     "uah": 84807,
     "shop": "OpenShop / Карамба",
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-3000-v2-21-0001-000312/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "warrantyMonths": 24,
     "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 84807,
-        "shop": "OpenShop / Карамба",
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-3000-v2-21-0001-000312/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "warrantyMonths": 24,
-        "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "BLUETTI|AC200L": {
     "uah": 69000,
@@ -711,21 +645,9 @@
     "shop": "OpenShop",
     "url": "https://openshop.ua/zaryadna-stantsiya-bluetti-elite-400-p-el400-eu-gy-bl-010/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 94246,
-        "shop": "OpenShop",
-        "url": "https://openshop.ua/zaryadna-stantsiya-bluetti-elite-400-p-el400-eu-gy-bl-010/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "BLUETTI|AC200MAX": {
     "uah": 83469,
@@ -823,21 +745,9 @@
     "shop": "OpenShop",
     "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-1000-pro/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 52819,
-        "shop": "OpenShop",
-        "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-1000-pro/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "Jackery|Explorer 2000 Pro (JE-2000A, EU)": {
     "uah": 43999,
@@ -1001,21 +911,9 @@
     "shop": "OpenShop",
     "url": "https://openshop.ua/zaryadna-stantsiya-ecoflow-delta-3-ultra-plus-ef-dl-h02-3up-efdelta3uplus-eu/",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 122716,
-        "shop": "OpenShop",
-        "url": "https://openshop.ua/zaryadna-stantsiya-ecoflow-delta-3-ultra-plus-ef-dl-h02-3up-efdelta3uplus-eu/",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "Powerness|Hiker U1000 (EU)": {
     "uah": 25999,
