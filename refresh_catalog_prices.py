@@ -1,4 +1,4 @@
-"""Refresh Advanto offers from product JSON-LD and preserve the previous values."""
+"""Refresh merchant offers from product JSON-LD and preserve the previous values."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -12,6 +12,10 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 HOST = "advanto.com.ua"
+FOSSIBOT_URLS = {
+    "FOSSiBOT|F2400": "https://fossi-bot.com.ua/ua/products/f2400",
+    "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
+}
 MAX_BYTES = 1_000_000
 AVAILABILITY = {
     "InStock": "in_stock",
@@ -66,7 +70,9 @@ def read_offer(html, url):
     return price, status
 
 
-def target(offer):
+def target(key, offer):
+    if FOSSIBOT_URLS.get(key) == offer["url"]:
+        return True
     url = urlsplit(offer["url"])
     return (offer["shop"] == "Advanto" and url.scheme == "https"
             and url.netloc == HOST and url.path.startswith("/product/"))
@@ -115,9 +121,9 @@ def main():
     args = parser.parse_args()
     path = ROOT / "prices.json"
     original = json.loads(path.read_text(encoding="utf-8"))
-    selected = [(key, offer) for key, offer in original.items() if target(offer)]
+    selected = [(key, offer) for key, offer in original.items() if target(key, offer)]
     if not selected:
-        raise SystemExit("No Advanto offers configured")
+        raise SystemExit("No supported offers configured")
     checked_on = datetime.now(timezone.utc).date().isoformat()
     with ThreadPoolExecutor(max_workers=3) as workers:
         results = dict(workers.map(lambda item: refresh(*item, checked_on), selected))

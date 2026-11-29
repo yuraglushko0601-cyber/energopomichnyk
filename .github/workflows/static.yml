@@ -46,17 +46,6 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
-      - name: Probe FOSSiBOT source without updating prices
-        if: github.event_name == 'push'
-        continue-on-error: true
-        run: |
-          python3 - <<'PYTHON'
-          from refresh_catalog_prices import fetch_offer
-          for model in ('f2400', 'f1200'):
-              url = f'https://fossi-bot.com.ua/ua/products/{model}'
-              price, availability = fetch_offer(url)
-              print(f'FOSSiBOT probe {model}: {price:g} UAH, {availability}')
-          PYTHON
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Prepare static files
