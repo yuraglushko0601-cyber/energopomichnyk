@@ -39,17 +39,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Refresh catalog prices
-        if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+        if: github.ref == 'refs/heads/main'
         run: |
           python3 refresh_catalog_prices.py
           if ! git diff --quiet -- prices.json; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
-      - name: Verify merchant prices on push
-        if: github.event_name == 'push'
-        continue-on-error: true
-        run: python3 refresh_catalog_prices.py --check
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Prepare static files
