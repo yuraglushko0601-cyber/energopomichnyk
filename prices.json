@@ -1,57 +1,57 @@
 {
   "EcoFlow|DELTA 3": {
-    "uah": 32999,
+    "uah": 32999.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC180P": {
-    "uah": 37799,
+    "uah": 37799.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "EcoFlow|DELTA 3 Max": {
-    "uah": 53499,
+    "uah": 53499.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|Elite 100 V2": {
-    "uah": 29999,
+    "uah": 29999.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "EcoFlow|DELTA 2": {
-    "uah": 31799,
+    "uah": 31799.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "EcoFlow|DELTA 3 Classic": {
-    "uah": 30599,
+    "uah": 30599.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC70P": {
     "uah": 26999,
@@ -898,13 +898,13 @@
     "sourceAgeDays": 21
   },
   "EcoFlow|DELTA 3 Ultra": {
-    "uah": 99799,
+    "uah": 99799.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-3-ultra-eu-version-efdelta3u-eu-ecoflow-delta-3-ultra-eu-99a817",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "до 6 днів"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "EcoFlow|DELTA 3 Ultra Plus": {
     "uah": 122716,
