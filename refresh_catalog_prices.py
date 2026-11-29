@@ -1,4 +1,4 @@
-"""Refresh Advanto offers from product JSON-LD and preserve the previous values."""
+"""Refresh Advanto and OpenShop offers from product JSON-LD and preserve the previous values."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -11,7 +11,16 @@ import tempfile
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-HOST = "advanto.com.ua"
+OPENSHOP_SKUS = {
+    "Jackery|Explorer 1000 v2": "556310",
+    "Jackery|Explorer 240 v2": "612429",
+    "Jackery|Explorer 500 v2": "604244",
+    "Jackery|Explorer 2000 v2": "619801",
+    "Jackery|Explorer 3000 v2": "612431",
+    "BLUETTI|Elite 400": "612419",
+    "Jackery|Explorer 1000 Pro (JE-1000B, EU)": "592260",
+    "EcoFlow|DELTA 3 Ultra Plus": "617293",
+}
 MAX_BYTES = 1_000_000
 AVAILABILITY = {
     "InStock": "in_stock",
@@ -43,7 +52,7 @@ class StructuredData(HTMLParser):
             self.current = None
 
 
-def read_offer(html, url):
+def read_offer(html, url, expected_sku=None):
     parser = StructuredData()
     parser.feed(html)
     matches = []
@@ -53,6 +62,8 @@ def read_offer(html, url):
         for node in nodes:
             offer = node.get("offers")
             if node.get("@type") != "Product" or not isinstance(offer, dict):
+                continue
+            if expected_sku is not None and str(node.get("sku")) != expected_sku:
                 continue
             if offer.get("@type") == "Offer" and offer.get("url") == url:
                 matches.append(offer)
@@ -66,13 +77,17 @@ def read_offer(html, url):
     return price, status
 
 
-def target(offer):
+def target(key, offer):
     url = urlsplit(offer["url"])
-    return (offer["shop"] == "Advanto" and url.scheme == "https"
-            and url.netloc == HOST and url.path.startswith("/product/"))
+    if url.scheme != "https":
+        return False
+    if url.netloc == "advanto.com.ua":
+        return offer["shop"] == "Advanto" and url.path.startswith("/product/")
+    return (url.netloc == "openshop.ua" and key in OPENSHOP_SKUS
+            and offer["shop"].split(" / ", 1)[0] == "OpenShop")
 
 
-def fetch_offer(url):
+def fetch_offer(url, expected_sku=None):
     response = subprocess.run(
         ["curl", "--silent", "--show-error", "--fail", "--max-time", "15",
          "--max-filesize", str(MAX_BYTES), "--write-out", "\n%{http_code}", url],
@@ -83,13 +98,13 @@ def fetch_offer(url):
         raise ValueError("Unexpected redirect or HTTP status")
     if len(raw) > MAX_BYTES:
         raise ValueError("Product page too large")
-    return read_offer(raw.decode("utf-8"), url)
+    return read_offer(raw.decode("utf-8"), url, expected_sku)
 
 
 def refresh(key, previous, checked_on):
     updated = dict(previous)
     try:
-        updated["uah"], updated["status"] = fetch_offer(previous["url"])
+        updated["uah"], updated["status"] = fetch_offer(previous["url"], OPENSHOP_SKUS.get(key))
     except (ValueError, OSError, KeyError, TypeError, AttributeError, subprocess.SubprocessError) as error:
         updated["status"] = "unknown"
         updated["stockCheckNote"] = (
@@ -115,9 +130,9 @@ def main():
     args = parser.parse_args()
     path = ROOT / "prices.json"
     original = json.loads(path.read_text(encoding="utf-8"))
-    selected = [(key, offer) for key, offer in original.items() if target(offer)]
+    selected = [(key, offer) for key, offer in original.items() if target(key, offer)]
     if not selected:
-        raise SystemExit("No Advanto offers configured")
+        raise SystemExit("No supported offers configured")
     checked_on = datetime.now(timezone.utc).date().isoformat()
     with ThreadPoolExecutor(max_workers=3) as workers:
         results = dict(workers.map(lambda item: refresh(*item, checked_on), selected))
