@@ -12,7 +12,17 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 HOST = "advanto.com.ua"
-FOSSIBOT_URLS = {
+VERIFIED_PRODUCT_URLS = {
+    "BLUETTI|AC50P": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
+    "BLUETTI|Elite 30 V2": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
+    "Jackery|Explorer 300 Plus": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
+    "BLUETTI|AC200PL": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
+    "Anker|535 PowerHouse": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
+    "BLUETTI|AC60": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
+    "Anker|SOLIX C800 Plus": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
+    "BLUETTI|EB55": "https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55",
+    "BLUETTI|AC200P": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
+    "BLUETTI|EB70": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
     "FOSSiBOT|F2400": "https://fossi-bot.com.ua/ua/products/f2400",
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
@@ -71,7 +81,7 @@ def read_offer(html, url):
 
 
 def target(key, offer):
-    if FOSSIBOT_URLS.get(key) == offer["url"]:
+    if VERIFIED_PRODUCT_URLS.get(key) == offer["url"]:
         return True
     url = urlsplit(offer["url"])
     return (offer["shop"] == "Advanto" and url.scheme == "https"
