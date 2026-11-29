@@ -1,0 +1,944 @@
+{
+  "EcoFlow|DELTA 3": {
+    "uah": 32999,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180P": {
+    "uah": 37799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Max": {
+    "uah": 53499,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 100 V2": {
+    "uah": 29999,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 2": {
+    "uah": 31799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Classic": {
+    "uah": 30599,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC70P": {
+    "uah": 26999,
+    "shop": "Foxtrot",
+    "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 200 V2": {
+    "uah": 64999,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/ua/zarjadna-stancija-universal-na-bluetti-elite-200-v2-2600-vt-2073-6-vt-god.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC50P": {
+    "uah": 19999,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200PL": {
+    "uah": 56999,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 30 V2": {
+    "uah": 15504,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Pro 3": {
+    "uah": 139990,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-pro-3-4096wh-7000w-efdeltapro3-eu-cbox/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Pro": {
+    "uah": 109990,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-pro-3600wh-1125000mah-black-deltapro-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|RIVER 2 Max": {
+    "uah": 22360,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-river-2-max-512wh-102400mah-500w-eu-river2max/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 2 Max": {
+    "uah": 55999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-2-max-2048wh-2400w-black-efdelta2max-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Max Plus": {
+    "uah": 69999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-max-plus-2048wh-3000w-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Plus": {
+    "uah": 37999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-plus-1024wh-1800w-ef_delta3plus-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 1500": {
+    "uah": 46066,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-1500-1536wh-1800w-efdelta1500-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|RIVER 2 Pro": {
+    "uah": 30999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-2-pro-768-vthod/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 3 Plus": {
+    "uah": 18999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-3-plus/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 260 Gen4": {
+    "uah": 15999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/efr260g4-h-eu-cb/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 520 Gen4": {
+    "uah": 24999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/efr520g4-h-eu-cb/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 2": {
+    "uah": 14999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-2-256-vthod/",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "EcoFlow|RIVER 3": {
+    "uah": 15999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-3/",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "Jackery|Explorer 1000 Plus (JE-1000C, EU)": {
+    "uah": 63999,
+    "shop": "Power Solutions",
+    "url": "https://www.powersol.com.ua/uk/product/jackery-explorer-1000-plus-portatyvna-elestrostancziya-1264-vt%C2%B7god-2000-vt/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 Plus (JE-2000C, EU)": {
+    "uah": 105999,
+    "shop": "Power Solutions",
+    "url": "https://www.powersol.com.ua/uk/product/jackery-explorer-2000-plus-portatyvna-elestrostancziya-2042-8-vt%C2%B7god-3000-vt/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "FOSSiBOT|F2400": {
+    "uah": 48832,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f2400",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "FOSSiBOT|F1800": {
+    "uah": 29999,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f1800",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "FOSSiBOT|F1200": {
+    "uah": 29900,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f1200",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "FOSSiBOT|F3600 Pro": {
+    "uah": 95999,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f3600",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "OUKITEL|P1000E Plus": {
+    "uah": 29170,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p1000e-plus/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 26499,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p1000e-plus/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 12,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P2001 Plus": {
+    "uah": 42845,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-plus/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 43999,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-plus/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 1,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P2001 Pro": {
+    "uah": 48620,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 44999,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-pro/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 1,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P5000 Pro": {
+    "uah": 105330,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p5000-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "AFERIY|P010": {
+    "uah": 19900,
+    "shop": "AFERIYUA",
+    "url": "https://aferiy.pp.ua/product/20258833-zaryadna-stantsiya-aferiy.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця.",
+    "warrantyMonths": 60,
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "AFERIY|P210": {
+    "uah": 43900,
+    "shop": "AFERIYUA",
+    "url": "https://aferiy.pp.ua/product/20234016-zaryadna-stantsiya-aferiy.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця.",
+    "warrantyMonths": 60,
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 1000 v2": {
+    "uah": 27400,
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-jackery-explorer-1000-v2-21-0001-000221/",
+    "shop": "OpenShop",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 40613,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35046-zaryadna-stanciya-jackery-explorer-1000-v2-21-0001-000221/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Jackery|Explorer 1000 (EU)": {
+    "uah": 22140,
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-1000eu",
+    "shop": "Portativka",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 35257,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35148-zaryadna-stanciya-jackery-explorer-1000eu-pb930982/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Jackery|Explorer 300 Plus": {
+    "uah": 18296,
+    "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
+    "shop": "iCenter",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 20134,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35147-zaryadna-stanciya-jackery-explorer-300-plus-21-0001-000010/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Pecron|E600LFP": {
+    "uah": 18890,
+    "shop": "Pecron Україна",
+    "url": "https://pecron.com.ua/product/pecron-e600lfp",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Уточнити наявність",
+    "warrantyMonths": 12
+  },
+  "Pecron|E1500LFP": {
+    "uah": 37999,
+    "shop": "Pecron Україна",
+    "url": "https://pecron.com.ua/product/pecron-e1500lfp",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Уточнити наявність",
+    "warrantyMonths": 12
+  },
+  "DJI|Power 1000": {
+    "uah": 28340,
+    "shop": "Zapas",
+    "url": "https://zapas1.com.ua/products/dji-dji-power-1000-dym1000h",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Суперечливі статуси: наявність / під замовлення"
+  },
+  "DJI|Power 2000": {
+    "uah": 41390,
+    "shop": "Zapas",
+    "url": "https://zapas1.com.ua/products/dji-power-2000-dym2000h",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Суперечливі статуси: наявність / під замовлення"
+  },
+  "Zendure|SuperBase V4600": {
+    "uah": 106469,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zendure-superbase-v4600-zdsbv4600-gy-eu-zaryadnaya-stantsiya/",
+    "status": "expected",
+    "date": "2026-11-29",
+    "warrantyMonths": 12
+  },
+  "Zendure|SuperBase V6400": {
+    "uah": 150289,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zendure-superbase-v6400-zdsbv6400-zaryadnaya-stantsiya/",
+    "status": "expected",
+    "date": "2026-11-29",
+    "warrantyMonths": 12
+  },
+  "DaranEner|NEO2000 (EU)": {
+    "uah": 39000,
+    "shop": "DaranEner",
+    "url": "https://daranener.com.ua/product/portativna-elektrostanciya-daranener-neo2000-2000-vt-2073-6-vt-god/",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "warrantyMonths": 24
+  },
+  "BLUETTI|AC70": {
+    "uah": 31999,
+    "shop": "Rozetka / KucLTD",
+    "url": "https://rozetka.com.ua/ua/470618094/p470618094/",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180": {
+    "uah": 77570,
+    "shop": "Rozetka / WattPoint",
+    "url": "https://rozetka.com.ua/ua/611304611/p611304611/",
+    "status": "unknown",
+    "date": "2026-11-29",
+    "sourceAgeDays": 14
+  },
+  "BLUETTI|AC50B": {
+    "uah": 23275,
+    "shop": "Rozetka / MiglioreShop",
+    "url": "https://rozetka.com.ua/ua/459551259/p459551259/",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "sourceAgeDays": 0
+  },
+  "BLUETTI|EB3A": {
+    "uah": 17999,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/zarjadnaja-stancija-universal-naja-bluetti-600w-eb3a.html",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "sourceAgeDays": 0
+  },
+  "BLUETTI|Elite 300": {
+    "uah": 76599,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/zarjadna-stancija-universalna-bluetti-elite-300-2400-vtcom-3014dot4-vt-god.html",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 240 v2": {
+    "uah": 13099,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-240-v2/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 500 v2": {
+    "uah": 15999,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-500-v2-21-0001-000275/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 v2": {
+    "uah": 43099,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-2000-v2-21-0001-000267/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 3000 v2": {
+    "uah": 84807,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-3000-v2-21-0001-000312/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 24,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200L": {
+    "uah": 69000,
+    "shop": "Zelen Store",
+    "url": "https://zelen-store.com.ua/zarjadna-stancija-bluetti-ac200l-2400w-1962",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "warrantyMonths": 3,
+    "note": "Ціна на товарній сторінці, наявність уточнюється."
+  },
+  "Anker|SOLIX C800": {
+    "uah": 29079,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zaryadnaya-stantsiya-anker-solix-c800-a1753/",
+    "date": "2026-11-29",
+    "status": "expected",
+    "sourceAgeDays": 0
+  },
+  "Anker|SOLIX C1000 (A1761, EU)": {
+    "uah": 45600,
+    "url": "https://rozetka.com.ua/ua/634508552/p634508552/",
+    "shop": "Rozetka / Pow_in_UA",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 41989,
+        "shop": "SEREN",
+        "url": "https://seren.com.ua/product/zariadna-stantsiia-anker-solix-c1000-a1761311",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "sourceAgeDays": 14
+      }
+    ]
+  },
+  "Anker|SOLIX C1000 Gen 2": {
+    "uah": 37116,
+    "shop": "Sota Store",
+    "url": "https://sota.store/ua/zaryadna-stanciya-anker-solix-c1000-gen-2-283663.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "На віддаленому складі продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Anker|SOLIX F3800": {
+    "uah": 129999,
+    "shop": "Портатив",
+    "url": "https://portativ.ua/ua/product_40792.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 3
+  },
+  "Anker|SOLIX C800 Plus": {
+    "uah": 32899,
+    "shop": "Lifovolt",
+    "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "5 днів"
+  },
+  "Anker|535 PowerHouse": {
+    "uah": 19999,
+    "shop": "АТЛ",
+    "url": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 14
+  },
+  "Anker|SOLIX F1200 (PowerHouse 757)": {
+    "uah": 48000,
+    "shop": "MEGASLON",
+    "url": "https://megaslon.com.ua/ua/portatyvnaia-zariadnaia-stantsyia-anker-solix-f1200-powerhouse-757-1229wh-1500w/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 10": {
+    "uah": 7200,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/bluetti-elite-10",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "3 дні"
+  },
+  "BLUETTI|Elite 400": {
+    "uah": 94246,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-bluetti-elite-400-p-el400-eu-gy-bl-010/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200MAX": {
+    "uah": 83469,
+    "shop": "АЛЛО",
+    "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-bluetti-ac200max-2-3.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|EB55": {
+    "uah": 29316,
+    "shop": "Avtolebedka",
+    "url": "https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC60": {
+    "uah": 30055,
+    "shop": "iCenter",
+    "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 30253,
+        "shop": "iCenter",
+        "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "sourceAgeDays": 4
+      }
+    ]
+  },
+  "BLUETTI|AC60P": {
+    "uah": 23480,
+    "shop": "Quanta",
+    "url": "https://www.quanta.com.ua/product/zariadna-stantsiia-bluetti-ac60p-504-vt-ch-zaryadnaya-s",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 14,
+    "note": "Продавець показує ціну та кошик. Наявність уточнюється."
+  },
+  "BLUETTI|AC240": {
+    "uah": 71123,
+    "shop": "YA.UA",
+    "url": "https://ya.ua/product/zariadna-stanciia-bluetti-ac240-power-station-59109/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько місяця",
+    "history": [
+      {
+        "uah": 71123,
+        "shop": "YA.UA",
+        "url": "https://ya.ua/product/zariadna-stanciia-bluetti-ac240-power-station-59109/",
+        "date": "2026-11-29",
+        "status": "in_stock"
+      }
+    ]
+  },
+  "BLUETTI|AC240P": {
+    "uah": 57559,
+    "shop": "Brain",
+    "url": "https://brain.com.ua/ukr/Zaryadna_stanciya_BLUETTI_AC240P_1843Wh_AC240P-p1148754.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "note": "Історична ціна зі збереженої сторінки продавця."
+  },
+  "BLUETTI|AC200P": {
+    "uah": 95000,
+    "shop": "Оптикс-Про",
+    "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180T (2 батареї)": {
+    "uah": 26884.39,
+    "shop": "volt-moto",
+    "url": "https://volt-moto.com.ua/product/zaryadna-stancziya-bluetti-ac180t-1433-vt%25c2%25b7god-1800-vt/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 2,
+    "note": "Сторінка вказує 1433 Вт·год. Комплект із двома батареями та ціну слід підтвердити у продавця."
+  },
+  "Jackery|Explorer 1000 Pro (JE-1000B, EU)": {
+    "uah": 52819,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-1000-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 Pro (JE-2000A, EU)": {
+    "uah": 43999,
+    "shop": "ITMag",
+    "url": "https://itmag.ua/ua/jackery-explorer-2000-pro/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 0,
+    "note": "Продавець просить уточнити ціну та наявність перед оплатою."
+  },
+  "Jackery|Explorer 3000 Pro (JE-3000A, EU)": {
+    "uah": 72740,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-3000-pro",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "3 дні"
+  },
+  "Jackery|Explorer 240 (EU)": {
+    "uah": 8100,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-240eu",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько тижня"
+  },
+  "Anker|SOLIX C300 (AC, EU)": {
+    "uah": 21149,
+    "shop": "SEREN",
+    "url": "https://seren.com.ua/product/zariadna-stantsiia-anker-solix-c300x-a1723311-a17223z1",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 21,
+    "note": "Продавець вказує два артикули. При замовленні уточнюйте версію A17223Z1 з розетками AC."
+  },
+  "BLUETTI|AC2A": {
+    "uah": 12959.02,
+    "shop": "MSG Generators",
+    "url": "https://msg-generators.com/charging-stations/charging-stations/bluetti-ac2a-lifepo4-charging-station",
+    "date": "2026-11-29",
+    "status": "expected",
+    "sourceAgeDays": 3,
+    "note": "Під замовлення."
+  },
+  "BLUETTI|EB70": {
+    "uah": 40000,
+    "shop": "Оптикс-Про",
+    "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько тижня"
+  },
+  "Jackery|Explorer 500 (EU)": {
+    "uah": 28286.9,
+    "shop": "Епіцентр / MyApple",
+    "url": "https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-jackery-explorer-500eu-pb930975-1f10dd74-09ee-65cc-8639-8ff67daa92b9.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Anker|SOLIX F2000": {
+    "uah": 79999,
+    "shop": "Generac",
+    "url": "https://generac.in.ua/zaryadna-stantsiya-anker-solix-f2000-2048wh-ac-2300w-100w-2xpd-3xusb-1xcar-mppt",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "OUKITEL|P800E": {
+    "uah": 16990,
+    "shop": "Rozetka / Sklep",
+    "url": "https://rozetka.com.ua/ua/571114546/p571114546/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "OUKITEL|P2001E": {
+    "uah": 37200,
+    "shop": "Shop Security",
+    "url": "https://shop-security.com.ua/portativna-zaryadna-stantsiya-oukitel-p2001e-2000w-2000wh",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 21
+  },
+  "FOSSiBOT|F800": {
+    "uah": 15950,
+    "shop": "Ohrana.ua",
+    "url": "https://ohrana.ua/uk/zaryadnaya-stantsiya-fossibot-f800.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 2
+  },
+  "ALLPOWERS|R600": {
+    "uah": 16999,
+    "shop": "ДНІПРО КОМФОРТ",
+    "url": "https://dneprkomfort.dp.ua/uk/zaryadna-stanciya-allpowers-r600-600w-299wh-r600",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "ALLPOWERS|S700": {
+    "uah": 16799,
+    "shop": "SEREN",
+    "url": "https://seren.com.ua/product/zariadna-stantsiia-allpowers-s700w-606-vt-ch-zaryadnaya-s",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 21,
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла."
+  },
+  "ALLPOWERS|R1500": {
+    "uah": 31999,
+    "shop": "iPeople",
+    "url": "https://ipeople.ua/products/zaryadna-stanciya-allpowers-r1500",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 4 днів"
+  },
+  "ALLPOWERS|R4000": {
+    "uah": 106035,
+    "shop": "Volis",
+    "url": "https://volis.com.ua/zariadna-stantsiia-allpowers-r4000-4000w-3456wh-r4000/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 7 днів"
+  },
+  "DJI|Power 500": {
+    "uah": 22396,
+    "shop": "StoreinUA",
+    "url": "https://tehko.com/products/zariadna-stanciia-dji-power-500/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 7 днів"
+  },
+  "Pecron|E2000LFP": {
+    "uah": 50372,
+    "shop": "MyTechnics",
+    "url": "https://mytechnics.com.ua/ua/zaryadnaya-stanciya-pecron-e2000lfp-1920wh-e2000lfp.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 21
+  },
+  "EcoFlow|DELTA 3 Ultra": {
+    "uah": 99799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-3-ultra-eu-version-efdelta3u-eu-ecoflow-delta-3-ultra-eu-99a817",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 6 днів"
+  },
+  "EcoFlow|DELTA 3 Ultra Plus": {
+    "uah": 122716,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-ecoflow-delta-3-ultra-plus-ef-dl-h02-3up-efdelta3uplus-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Powerness|Hiker U1000 (EU)": {
+    "uah": 25999,
+    "shop": "COMFY",
+    "url": "https://comfy.ua/ua/zarjadnaja-stancija-universal-naja-powerness-hiker-u1000.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 14
+  },
+  "EcoFlow|DELTA Max 1600": {
+    "uah": 91000,
+    "shop": "Епіцентр",
+    "url": "https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-ecoflow-delta-max-1600-1612-vt-god-1f0f799c-1edd-6ac4-9c74-e9320592c654.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Max 2000": {
+    "uah": 60999,
+    "shop": "Prom.ua",
+    "url": "https://prom.ua/ua/p3134231617-zaryadnaya-stantsiya-ecoflow.html",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 14,
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла."
+  }
+}

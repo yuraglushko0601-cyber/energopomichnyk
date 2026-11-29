@@ -1,6 +1,6 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102a43"><meta name="description" content="ЕнергоПомічник — безкоштовний підбір зарядної станції для квартири, будинку або роботи з дому. Розрахунок автономності та порівняння моделей."><title>ЕнергоПомічник v1.1.2 — підбір зарядної станції</title><style>
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102a43"><meta name="description" content="ЕнергоПомічник — безкоштовний підбір зарядної станції для квартири, будинку або роботи з дому. Розрахунок автономності та порівняння моделей."><title>ЕнергоПомічник v1.2-alpha34 — підбір зарядної станції</title><style>
 :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#142536;background:#f4f7fa}*{box-sizing:border-box}body{margin:0}header{background:#102a43;color:white;padding:24px 18px}.wrap{max-width:1100px;margin:auto}header .wrap{display:flex;align-items:center;gap:14px}.logo{font-size:30px}h1{font-size:24px;margin:0}header p{margin:5px 0 0;color:#c9d8e5;font-size:14px}main{padding:24px 16px 55px}h2{font-size:22px;margin:0 0 8px}h3{font-size:18px;margin:0 0 8px}.sub{color:#607589;font-size:14px;line-height:1.55}.card{background:white;border:1px solid #dce5ed;border-radius:17px;padding:22px;margin-bottom:16px;box-shadow:0 4px 20px #163a5610}.steps{display:flex;gap:8px;margin:0 0 20px}.step{flex:1;height:7px;background:#e2eaf0;border-radius:12px}.step.active{background:#1976b8}.step.done{background:#32a878}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.choice{border:2px solid #dce5ed;background:white;border-radius:13px;padding:18px 12px;text-align:left;cursor:pointer;font:inherit;min-height:86px}.choice.selected{border-color:#1769aa;background:#eef7ff}.choice b{display:block;margin-bottom:6px}.choice span{font-size:13px;color:#66798a}.nav{display:flex;gap:12px;justify-content:space-between;margin-top:22px}button{cursor:pointer;font:inherit}button.primary{background:#1769aa;color:white;border:0;padding:13px 22px;border-radius:10px;font-weight:700}button.secondary{background:#eaf2f8;color:#17466b;border:0;padding:12px 18px;border-radius:10px;font-weight:600}button:disabled{opacity:.5;cursor:not-allowed}.hidden{display:none!important}.device-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.device{border:1px solid #dce5ed;border-radius:12px;padding:13px;display:flex;align-items:center;gap:9px}.device input{width:19px;height:19px;accent-color:#1769aa}.device label{flex:1;cursor:pointer}.device small{display:block;color:#6a7f8f;font-size:12px;margin-top:3px}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}label.field{display:block;font-size:14px;font-weight:600}input[type=number],input[type=text],select{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #cddbe7;border-radius:9px;font:inherit;background:white;color:#142536}.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}.metric{background:#f1f7fc;padding:16px;border-radius:12px}.metric strong{display:block;font-size:25px}.metric small{color:#5f7180}.notice{border-left:4px solid #e4aa42;background:#fff8e8;padding:13px 15px;border-radius:6px;margin:15px 0;line-height:1.5;font-size:14px}.good{border-left-color:#34a77b;background:#f0faf5}.results{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.result{border:1px solid #dbe5ec;border-radius:13px;padding:18px;display:flex;flex-direction:column;gap:9px}.result h3{margin:0}.result .tag{font-size:12px;font-weight:700;color:#1769aa}.result p{margin:0;font-size:14px;line-height:1.45}.result .price{font-size:18px;font-weight:700}.result a{color:#1769aa}.result .bottom{margin-top:auto}.details{font-size:13px;color:#687f8f}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.toolbar select,.toolbar input{width:auto;max-width:230px;margin:0}.compare{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:11px;border-bottom:1px solid #dce5ed;min-width:125px}footer{padding:20px;color:#647889;font-size:12px;line-height:1.6;text-align:center}details{margin-top:15px}summary{cursor:pointer;font-weight:650;padding:10px 0}.fine{font-size:12px;color:#63798b}.qty{width:80px!important}.device-edit{padding:14px;border:1px solid #dce5ed;border-radius:12px;margin:10px 0;background:#f9fcff}.device-edit h3{font-size:16px;margin-bottom:10px}.help{font-size:12px;color:#607589;line-height:1.5;display:block;margin-top:6px}.budget-custom{margin-top:12px;max-width:420px}.hint{background:#f1f7fc;border-radius:9px;padding:12px;margin-top:12px;color:#38526b;font-size:13px;line-height:1.5}.count{color:#66798a;font-size:13px}@media(max-width:700px){.choices,.results,.formgrid,.metric-grid{grid-template-columns:1fr}.device-list{grid-template-columns:1fr}.card{padding:17px}.choice{min-height:66px}.metric strong{font-size:21px}}@media print{header,.nav,.toolbar,button,details,footer{display:none!important}body{background:white}.card{box-shadow:none}}
-</style></head><body><header><div class="wrap"><div class="logo">⚡</div><div><h1>ЕнергоПомічник</h1><p>Підберемо резервне живлення під твої потреби</p></div></div></header><main class="wrap"><div id="wizard"><div class="steps" aria-label="Етапи"><div class="step active"></div><div class="step"></div><div class="step"></div><div class="step"></div></div>
+.station-media{height:148px;display:grid;place-items:center;background:#f1f5f9;border-radius:12px;margin-bottom:12px;color:#526779;overflow:hidden}.station-media img{width:100%;height:148px;object-fit:contain}.station-placeholder{text-align:center;font-size:12px}.station-placeholder svg{display:block;margin:0 auto 8px;width:64px;height:48px}</style></head><body><header><div class="wrap"><div class="logo">⚡</div><div><h1>ЕнергоПомічник</h1><p>Підберемо резервне живлення під твої потреби</p></div></div></header><main class="wrap"><div id="wizard"><div class="steps" aria-label="Етапи"><div class="step active"></div><div class="step"></div><div class="step"></div><div class="step"></div></div>
 <section class="card panel" data-step="0"><h2>Де використовуватимеш станцію?</h2><p class="sub">Обери найближчий варіант — ми запропонуємо типові прилади, які можна змінити.</p><div class="choices" id="scenarios"><button class="choice selected" data-scenario="flat"><b>🏢 Квартира</b><span>Світло, холодильник, інтернет</span></button><button class="choice" data-scenario="house"><b>🏠 Будинок</b><span>Котел, освітлення, зв'язок</span></button><button class="choice" data-scenario="work"><b>💻 Робота з дому</b><span>Ноутбук, монітор, роутер</span></button></div></section>
 <section class="card panel hidden" data-step="1"><h2>Скільки годин немає світла?</h2><p class="sub">Вкажи бажану тривалість автономної роботи.</p><div class="choices" id="hours"><button class="choice" data-hours="4"><b>4 години</b></button><button class="choice selected" data-hours="6"><b>6 годин</b></button><button class="choice" data-hours="8"><b>8 годин</b></button><button class="choice" data-hours="12"><b>12 годин</b></button></div></section>
 <section class="card panel hidden" data-step="2"><h2>Що потрібно живити?</h2><p class="sub">Обери прилади. Потужності — орієнтовні; для точного розрахунку краще взяти їх із шильдика або паспорта пристрою.</p><div class="device-list" id="devices"></div><details id="deviceEditor"><summary>✏️ Налаштувати вибрані прилади (<span id="deviceCount">0</span>)</summary><p class="sub">Тут показані тільки пристрої, які ти відмітив вище. Якщо знаєш точну потужність — введи її. Інакше залиш приблизне значення.</p><div id="deviceDetails"></div><p class="fine">Для холодильника вказуй орієнтовні фактичні години роботи компресора, а не весь період відключення. Значення за замовчуванням є лише припущенням.</p></details></section>
@@ -8,21 +8,952 @@
 <details><summary>⚙️ Додаткові налаштування — необов'язково</summary><div class="hint">Не знаєш, що означають ці цифри? <b>Нічого не змінюй.</b> Ми вже встановили орієнтовні значення для розрахунку. Це не гарантує сумісності станції з усіма приладами.</div><div class="formgrid" style="margin-top:14px"><label class="field">Втрати під час перетворення електроенергії (ККД), %<input id="eff" type="number" value="90" min="50" max="100"><span class="help">Частина енергії витрачається самою станцією. 90% означає, що приблизно 10% втрачається. Зазвичай можна залишити 90%.</span></label><label class="field">Доступна частина заряду батареї, %<input id="dod" type="number" value="85" min="10" max="100"><span class="help">Не вся паспортна ємність обов'язково доступна для використання. 85% — обережне припущення; точне значення залежить від моделі.</span></label><label class="field">Додатковий запас батареї, %<input id="reserve" type="number" value="15" min="0" max="100"><span class="help">Запас на непередбачені витрати енергії. 15% означає, що потрібну ємність збільшимо на 15%.</span></label><label class="field">Додаткова потужність під час запуску, Вт<input id="surge" type="number" value="0" min="0" max="20000"><span class="help">Холодильник або насос під час запуску може короткочасно споживати більше. Якщо не знаєш точного значення з документації — залиш 0; сервіс попередить, що пускову сумісність не перевірено.</span></label></div><button class="secondary" type="button" id="resetAdvanced">Повернути стандартні значення</button></details></section>
 <div class="nav"><button class="secondary" id="back" disabled>Назад</button><button class="primary" id="next">Далі →</button></div></div>
 <section class="card hidden" id="output"><h2>Твій результат</h2><p class="sub" id="summary"></p><div class="metric-grid"><div class="metric"><small>Потрібна ємність</small><strong id="required">—</strong></div><div class="metric"><small>Одночасна потужність</small><strong id="peak">—</strong></div><div class="metric"><small>Енергія за період</small><strong id="consumption">—</strong></div></div><div class="notice" id="risk"></div><div class="toolbar"><button class="secondary" id="edit">← Змінити відповіді</button><button class="secondary" id="save">Зберегти розрахунок</button><button class="secondary" id="print">Зберегти як PDF</button></div><p class="fine" id="saved"></p></section>
-<section class="card hidden" id="recommend"><h2>Зарядні станції</h2><p class="sub">Підбір за твоїми потребами та бюджетом. Ціни історичні, тому навіть відповідні варіанти потребують перевірки перед покупкою.</p><div id="recommendStatus" class="notice" role="status"></div><div class="toolbar"><label class="field">Бренд<select id="brand"><option value="">Усі бренди</option></select></label><label class="field">Пошук моделі<input id="search" type="text" placeholder="Наприклад, AC180"></label><label class="field">Показати<select id="filter"><option value="fit">Відповідають потребам і бюджету</option><option value="budget">Компроміси в бюджеті</option><option value="over">Підходять, але дорожчі</option><option value="unknown">Підходять, ціна невідома</option><option value="verified">Усі перевірені моделі</option><option value="all">Повний каталог</option></select></label></div><p class="count" id="matches"></p><div class="results" id="cards"></div><details id="comparison"><summary>Порівняння вибраних моделей (до 4)</summary><div class="compare" id="compare"></div></details></section>
+<section class="card hidden" id="recommend"><h2>Зарядні станції</h2><p class="sub">Підбір за твоїми потребами та бюджетом. Для рекомендацій враховано пропозиції, наявність яких підтверджено за даними продавців під час останньої перевірки. Ціна й наявність можуть змінитися.</p><div id="recommendStatus" class="notice" role="status"></div><div class="toolbar"><label class="field">Бренд<select id="brand"><option value="">Усі бренди</option></select></label><label class="field">Пошук моделі<input id="search" type="text" placeholder="Наприклад, AC180"></label><label class="field">Показати<select id="filter"><option value="fit">Відповідають потребам і бюджету</option><option value="budget">Компроміси в бюджеті</option><option value="over">Підходять, але дорожчі</option><option value="unknown">Підходять, ціна невідома</option><option value="verified">Усі перевірені моделі</option><option value="all">Повний каталог</option></select></label></div><p class="count" id="matches"></p><div class="results" id="cards"></div><details id="comparison"><summary>Порівняння вибраних моделей (до 4)</summary><div class="compare" id="compare"></div></details></section>
 </main><footer class="wrap">Результати орієнтовні, не гарантують сумісності або фактичного часу роботи. Підключення до домашньої мережі має виконувати кваліфікований електрик. Ціни не оновлюються в реальному часі.</footer><script>
-const stations=[{"brand":"EcoFlow","model":"RIVER 2","wh":256,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"RIVER 2 Max","wh":512,"w":500,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"RIVER 2 Pro","wh":768,"w":800,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"RIVER 3","wh":245,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"RIVER 3 Plus","wh":286,"w":600,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"DELTA 2","wh":1024,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"EcoFlow","model":"DELTA 3","wh":1024,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://eu.ecoflow.com/products/delta-3-series-portable-power-station","verified":true},{"brand":"EcoFlow","model":"DELTA 3 Plus","wh":1024,"w":1800,"chem":"LiFePO₄","solar":1000,"source":"https://manuals.ecoflow.com/redirect?to=%2Fproduct%2Fdelta-3-plus","verified":true},{"brand":"EcoFlow","model":"DELTA 2 Max","wh":2048,"w":2400,"chem":"LiFePO₄","solar":1000,"source":"https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-DELTA-2-Max-User-Manual%28en%29.pdf","verified":true},{"brand":"EcoFlow","model":"DELTA Pro","wh":3600,"w":3600,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"EB3A","wh":268,"w":600,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC2A","wh":204,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC50B","wh":448,"w":700,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC50P","wh":504,"w":700,"chem":"LiFePO₄","solar":null,"source":"https://bluetti.com/wp-content/uploads/2025/01/Premium-Series-Datasheet-En-V1.0-UK.pdf","verified":true},{"brand":"BLUETTI","model":"AC70","wh":768,"w":1000,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC70P","wh":864,"w":1000,"chem":"LiFePO₄","solar":500,"source":"https://bluetti.com/wp-content/uploads/2024/07/AC70P-Spec.pdf","verified":true},{"brand":"BLUETTI","model":"AC180","wh":1152,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://www.bluettipower.eu/pages/ac180","verified":true},{"brand":"BLUETTI","model":"AC180P","wh":1440,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC200L","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"BLUETTI","model":"AC200PL","wh":2304,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Anker","model":"SOLIX C300","wh":288,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Anker","model":"SOLIX C800","wh":768,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Anker","model":"SOLIX C1000 (A1761, EU)","wh":1056,"w":1800,"chem":"LiFePO₄","solar":600,"source":"https://service.anker.com/article-description/Anker-SOLIX-C1000-C1000X-Portable-Power-Station-USER-GUIDE-A1761-en-GB","verified":true},{"brand":"Anker","model":"SOLIX C1000 Gen 2","wh":1024,"w":2000,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Anker","model":"SOLIX F2000","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Anker","model":"SOLIX F3800","wh":3840,"w":6000,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 240 v2","wh":256,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 300 Plus","wh":288,"w":300,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 500 v2","wh":512,"w":500,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 1000 v2","wh":1070,"w":1500,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 2000 v2","wh":2042,"w":2200,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"Jackery","model":"Explorer 3000 v2","wh":3072,"w":3600,"chem":"Не перевірено","solar":null,"source":"https://hotline.ua/ua/mobile/zaryadnye-stancii/","verified":false},{"brand":"OUKITEL","model":"P800E","wh":512,"w":800,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"OUKITEL","model":"P1000E Plus","wh":1024,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"OUKITEL","model":"P2001E","wh":2000,"w":2000,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"OUKITEL","model":"P2400E","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"FOSSiBOT","model":"F800","wh":512,"w":800,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"FOSSiBOT","model":"F1200","wh":1024,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"FOSSiBOT","model":"F1800","wh":1024,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"FOSSiBOT","model":"F2400","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"FOSSiBOT","model":"F3600","wh":3840,"w":3600,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"ALLPOWERS","model":"R600","wh":299,"w":600,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"ALLPOWERS","model":"S700","wh":606,"w":700,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"ALLPOWERS","model":"R1500","wh":1152,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"ALLPOWERS","model":"R2500","wh":2016,"w":2500,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"ALLPOWERS","model":"R4000","wh":3456,"w":4000,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"DJI","model":"Power 500","wh":512,"w":1000,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"DJI","model":"Power 1000","wh":1024,"w":2200,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"DJI","model":"Power 2000","wh":2048,"w":3000,"chem":"Не перевірено","solar":null,"source":"https://quanta.com.ua/power-stantsii","verified":false},{"brand":"Pecron","model":"E600LFP","wh":614,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Pecron","model":"E1500LFP","wh":1536,"w":2200,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Pecron","model":"E2000LFP","wh":1920,"w":2000,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"AFERIY","model":"P010","wh":512,"w":800,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"AFERIY","model":"P110","wh":1248,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"AFERIY","model":"P210","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"VTOMAN","model":"Jump 600X","wh":299,"w":600,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"VTOMAN","model":"FlashSpeed 1500","wh":1548,"w":1500,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"VTOMAN","model":"Jump 1800","wh":1548,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Choetech","model":"BS005","wh":499,"w":500,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Choetech","model":"BS006","wh":1024,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Oscal","model":"PowerMax 6000","wh":3600,"w":6000,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Oscal","model":"PowerMax 2400","wh":1872,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Energizer","model":"PPS320","wh":320,"w":300,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false},{"brand":"Energizer","model":"PPS700","wh":626,"w":700,"chem":"Не перевірено","solar":null,"source":"https://comfy.ua/ua/charging-stations/","verified":false}];
-const prices={
- 'EcoFlow|RIVER 2':{uah:11498,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'EcoFlow|RIVER 2 Max':{uah:20590,shop:'VR Store',url:'https://vr-store.com.ua/ua/portatyvnye-zariadnye-stantsyy',date:'2026-11-15'},
- 'EcoFlow|RIVER 3 Plus':{uah:17187,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'EcoFlow|DELTA 2':{uah:36999,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'EcoFlow|DELTA 3':{uah:38999,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'EcoFlow|DELTA 3 Plus':{uah:43999,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'EcoFlow|DELTA 2 Max':{uah:54990,shop:'VR Store',url:'https://vr-store.com.ua/ua/portatyvnye-zariadnye-stantsyy',date:'2026-11-15'},
- 'EcoFlow|DELTA Pro':{uah:114999,shop:'EcoFlow Україна',url:'https://ecoflow.com.ua/power-station/',date:'2026-11-15'},
- 'BLUETTI|AC70P':{uah:27390,shop:'VR Store',url:'https://vr-store.com.ua/ua/portatyvnye-zariadnye-stantsyy',date:'2026-11-15'},
- 'BLUETTI|AC180P':{uah:41990,shop:'VR Store (очікується)',url:'https://vr-store.com.ua/ua/portatyvnye-zariadnye-stantsyy',date:'2026-11-15'},
- 'OUKITEL|P1000E Plus':{uah:29990,shop:'VR Store',url:'https://vr-store.com.ua/ua/portatyvnye-zariadnye-stantsyy',date:'2026-11-15'}
+const stations=[{"brand":"EcoFlow","model":"RIVER 2","wh":256,"w":300,"chem":"LiFePO₄","solar":110,"source":"https://www.ecoflow.com/eu/support/faq?category=portable-power-stations&page=21","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 2 Max","wh":512,"w":500,"chem":"LiFePO₄","solar":220,"source":"https://www.ecoflow.com/eu/support/faq?category=portable-power-stations&page=21","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 2 Pro","wh":768,"w":800,"chem":"LiFePO₄","solar":220,"source":"https://www.ecoflow.com/eu/support/faq?category=portable-power-stations&page=21","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 3","wh":245,"w":300,"chem":"Не перевірено","solar":null,"source":"https://www.ecoflow.com/eu/river-3-series-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 3 Plus","wh":258,"w":600,"chem":"Не перевірено","solar":220,"source":"https://eu.ecoflow.com/","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 2","wh":1024,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://eu.ecoflow.com/pages/portable-power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3","wh":1024,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://eu.ecoflow.com/products/delta-3-series-portable-power-station","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Plus","wh":1024,"w":1800,"chem":"LiFePO₄","solar":1000,"source":"https://manuals.ecoflow.com/redirect?to=%2Fproduct%2Fdelta-3-plus","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 2 Max","wh":2048,"w":2400,"chem":"LiFePO₄","solar":1000,"source":"https://www.ecoflow.no/media/content/pdf/Ecoflow/EcoFlow-DELTA-2-Max-User-Manual%28en%29.pdf","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA Pro","wh":3600,"w":3600,"chem":"Не перевірено","solar":null,"source":"https://eu.ecoflow.com/pages/portable-power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"EB3A","wh":268,"w":600,"chem":"Не перевірено","solar":200,"source":"https://ua.bluettipower.eu/pages/де-купити-продукцію-bluetti","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC2A","wh":204,"w":300,"chem":"Не перевірено","solar":null,"source":"https://ie.bluettipower.eu/pages/member-sale","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC50B","wh":448,"w":700,"chem":"Не перевірено","solar":null,"source":"https://ie.bluettipower.eu/pages/member-sale","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC50P","wh":504,"w":700,"chem":"LiFePO₄","solar":null,"source":"https://bluetti.com/wp-content/uploads/2025/01/Premium-Series-Datasheet-En-V1.0-UK.pdf","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC70","wh":768,"w":1000,"chem":"Не перевірено","solar":null,"source":"https://ua.bluettipower.eu/pages/де-купити-продукцію-bluetti","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC70P","wh":864,"w":1000,"chem":"LiFePO₄","solar":500,"source":"https://bluetti.com/wp-content/uploads/2024/07/AC70P-Spec.pdf","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC180","wh":1152,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://www.bluettipower.eu/pages/ac180","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC180P","wh":1440,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://ua.bluettipower.eu/pages/де-купити-продукцію-bluetti","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC200L","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://ua.bluettipower.eu/pages/де-купити-продукцію-bluetti","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC200PL","wh":2304,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://ua.bluettipower.eu/pages/де-купити-продукцію-bluetti","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 30 V2","wh":288,"w":600,"chem":"LiFePO₄","solar":null,"source":"https://ie.bluettipower.eu/collections/all","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX C800","wh":768,"w":1200,"chem":"Не перевірено","solar":300,"source":"https://service.anker.com/article-description/Anker-SOLIX-C800-Portable-Power-Station-USER-GUIDE","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX C1000 (A1761, EU)","wh":1056,"w":1800,"chem":"LiFePO₄","solar":600,"source":"https://service.anker.com/article-description/Anker-SOLIX-C1000-C1000X-Portable-Power-Station-USER-GUIDE-A1761-en-GB","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX C1000 Gen 2","wh":1024,"w":2000,"chem":"LiFePO₄","solar":600,"source":"https://www.ankersolix.com/eu/products/c1000-gen2","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX F2000","wh":2048,"w":2300,"chem":"LiFePO4","solar":1000,"source":"https://beta.au.anker.com/uk/products/b1780211","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX F3800","wh":3840,"w":6000,"chem":"Не перевірено","solar":2400,"source":"https://service.anker.com/article-description/Anker-SOLIX-F3800-Portable-Power-Station-USERGUIDE","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 240 v2","wh":256,"w":300,"chem":"LiFePO₄","solar":100,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682974433179-Explorer-240-V2-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 300 Plus","wh":288,"w":300,"chem":"LiFePO₄","solar":100,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971950363-Explorer-300-Plus-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 500 v2","wh":512,"w":500,"chem":"LiFePO₄","solar":200,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52683025669403-Explorer-500-V2-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 1000 v2","wh":1070,"w":1500,"chem":"Не перевірено","solar":null,"source":"https://eu.jackery.com/collections/portable-power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 2000 v2","wh":2042,"w":2200,"chem":"LiFePO₄","solar":400,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52683003413915-Explorer-2000-V2-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 3000 v2","wh":3072,"w":3600,"chem":"LiFePO₄","solar":1000,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52683028389787-Explorer-3000-V2-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P800E","wh":512,"w":800,"chem":"LiFePO₄","solar":200,"source":"https://eu.oukitel.com/products/oukitel-p800-portable-power-station-800w-512wh?variant=50948432232768","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P1000E Plus","wh":1024,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://eu.oukitel.com/products/oukitel-p1000-plus-portable-power-station-1800w-1024wh","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P2001E","wh":2000,"w":2000,"chem":"LiFePO4","solar":500,"source":"https://eu.oukitel.com/products/p2001-portable-power-station","verified":true,"photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P2001 Plus","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://eu.oukitel.com/products/oukitel-p2001-plus-portable-power-station?variant=48439682531648","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"FOSSiBOT","model":"F800","wh":512,"w":800,"chem":"LiFePO₄","solar":null,"source":"https://eu.fossibot.com/pages/user-guides","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"FOSSiBOT","model":"F1200","wh":1024,"w":1200,"chem":"LiFePO₄","solar":null,"source":"https://eu.fossibot.com/pages/user-guides","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"FOSSiBOT","model":"F1800","wh":1024,"w":1800,"chem":"Не перевірено","solar":null,"source":"https://eu.fossibot.com/pages/ua-power","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"FOSSiBOT","model":"F2400","wh":2048,"w":2400,"chem":"LiFePO₄","solar":null,"source":"https://eu.fossibot.com/pages/user-guides","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"FOSSiBOT","model":"F3600 Pro","wh":3840,"w":3600,"chem":"LiFePO₄","solar":2000,"source":"https://eu.fossibot.com/products/fossibot-f3600-pro","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"ALLPOWERS","model":"R600","wh":299,"w":600,"chem":"LiFePO₄","solar":null,"source":"https://iallpowers.eu/collections/portable-power-station-r-series","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"ALLPOWERS","model":"S700","wh":604,"w":700,"chem":"Не перевірено","solar":null,"source":"https://iallpowers.eu/collections/sale-product","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"ALLPOWERS","model":"R1500","wh":1152,"w":1800,"chem":"LiFePO₄","solar":650,"source":"https://iallpowers.eu/uk/pages/portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 300","wh":3014.4,"w":2400,"chem":"LiFePO₄","solar":null,"source":"https://ie.bluettipower.eu/collections/all","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"ALLPOWERS","model":"R4000","wh":3456,"w":4000,"chem":"LiFePO₄","solar":2000,"source":"https://iallpowers.eu/uk/pages/portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"DJI","model":"Power 500","wh":512,"w":1000,"chem":"LiFePO₄","solar":null,"source":"https://www.dji.com/power-500/specs","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"DJI","model":"Power 1000","wh":1024,"w":2200,"chem":"LiFePO₄","solar":null,"source":"https://store.dji.com/content/beginners-guide-of-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"DJI","model":"Power 2000","wh":2048,"w":3000,"chem":"LiFePO₄","solar":null,"source":"https://www.dji.com/power-2000/specs","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Pecron","model":"E600LFP","wh":614,"w":1200,"chem":"Не перевірено","solar":null,"source":"https://es.pecron.com/collections/e-series","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Pecron","model":"E1500LFP","wh":1536,"w":2200,"chem":"Не перевірено","solar":null,"source":"https://es.pecron.com/collections/e-series","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Pecron","model":"E2000LFP","wh":1920,"w":2000,"chem":"Не перевірено","solar":null,"source":"https://es.pecron.com/collections/e-series","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"AFERIY","model":"P010","wh":512,"w":800,"chem":"Не перевірено","solar":null,"source":"https://eu.aferiy.com/pages/product-registration","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 1500","wh":1536,"w":1800,"chem":"LiFePO₄","solar":500,"source":"https://eu.ecoflow.com/products/delta-3-1500-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"AFERIY","model":"P210","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://eu.aferiy.com/pages/product-registration","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 10","wh":128,"w":200,"chem":"LiFePO₄","solar":null,"source":"https://ie.bluettipower.eu/collections/all","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Max","wh":2048,"w":2400,"chem":"Не перевірено","solar":null,"source":"https://eu.ecoflow.com/products/delta-3-max-series-solar-generator-pv400w","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Max Plus","wh":2048,"w":3000,"chem":"Не перевірено","solar":null,"source":"https://eu.ecoflow.com/products/delta-3-max-series-solar-generator-pv400w","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 100 V2","wh":1024,"w":1800,"chem":"LiFePO₄","solar":null,"source":"https://checkout.bluettipower.eu/pages/portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 200 V2","wh":2073.6,"w":2600,"chem":"LiFePO₄","solar":1000,"source":"https://www.bluettipower.eu/products/elite-200-v2-portable-power-station-ukraine","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA Pro 3","wh":4096,"w":4000,"chem":"LiFePO₄","solar":2600,"source":"https://eu.ecoflow.com/products/delta-pro-3-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P2001 Pro","wh":2048,"w":3200,"chem":"LiFePO₄","solar":1000,"source":"https://eu.oukitel.com/pages/user-manuals","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"Elite 400","wh":3840,"w":2600,"chem":"LiFePO₄","solar":null,"source":"https://ie.bluettipower.eu/collections/all","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"OUKITEL","model":"P5000 Pro","wh":5120,"w":4000,"chem":"LiFePO₄","solar":1000,"source":"https://eu.oukitel.com/pages/user-manuals","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Ultra","wh":3072,"w":3600,"chem":"LiFePO₄","solar":800,"source":"https://manuals.ecoflow.com/eu/product/delta-3-ultra?lang=en_US","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Ultra Plus","wh":3072,"w":3600,"chem":"LiFePO₄","solar":1600,"source":"https://manuals.ecoflow.com/eu/product/delta-3-ultra-plus?lang=en_US","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Zendure","model":"SuperBase V4600","wh":4608,"w":3800,"chem":"LiFePO₄","solar":null,"source":"https://zendure.com/products/zendure-superbase-v","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Zendure","model":"SuperBase V6400","wh":6438,"w":3800,"chem":"Напівтвердотільний","solar":null,"source":"https://zendure.com/products/zendure-superbase-v","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"DaranEner","model":"NEO2000 (EU)","wh":2073.6,"w":2000,"chem":"LiFePO₄","solar":600,"source":"https://www.daranener.com/products/daranener-neo2000-portable-power-station-2000w-2073-6wh-au-warehouse","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX C300 (AC, EU)","wh":288,"w":300,"chem":"LiFePO₄","solar":100,"source":"https://www.anker.com/de/products/a17223z1-c300","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX C800 Plus","wh":768,"w":1200,"chem":"LiFePO₄","solar":null,"source":"https://beta.au.anker.com/eu-de/collections/power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"535 PowerHouse","wh":512,"w":500,"chem":"Не перевірено","solar":null,"source":"https://beta.au.anker.com/eu-de/collections/power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Anker","model":"SOLIX F1200 (PowerHouse 757)","wh":1229,"w":1500,"chem":"Не перевірено","solar":null,"source":"https://beta.au.anker.com/eu-de/collections/power-stations","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Powerness","model":"Hiker U1000 (EU)","wh":1166.4,"w":1000,"chem":"NMC","solar":null,"source":"https://www.powerness.com/Uploads/us/goods/20230107/4fb90a8e18e9a16294d06a237f62648f.pdf","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"VTOMAN","model":"Jump 600X (299 Wh, UK)","wh":299,"w":600,"chem":"LiFePO₄","solar":100,"source":"https://uk.vtoman.com/products/vtoman-jump-600x-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"VTOMAN","model":"FlashSpeed 2400 (UK)","wh":1408,"w":2400,"chem":"LiFePO₄","solar":600,"source":"https://uk.vtoman.com/products/flashspeed-2400-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"70mai","model":"Hiker 400 (230 V)","wh":378,"w":400,"chem":"NCM","solar":120,"source":"https://powerstation.70mai.com/hiker400/","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 1000 Plus (JE-1000C, EU)","wh":1264.64,"w":2000,"chem":"LiFePO₄","solar":800,"source":"https://it.jackery.com/content/dam/jackery/it/user-guide/portable-power-station/Jackery_Explorer_1000_Plus_User_Guide.pdf","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA Max 1600","wh":1612,"w":2000,"chem":"NCM","solar":800,"source":"https://eu.ecoflow.com/products/delta-max-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 2000 Plus (JE-2000C, EU)","wh":2042.8,"w":3000,"chem":"LiFePO₄","solar":1400,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682966295195-Explorer-2000-Plus-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA Max 2000","wh":2016,"w":2400,"chem":"NCM","solar":800,"source":"https://eu.ecoflow.com/products/delta-max-portable-power-station","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC200MAX","wh":2048,"w":2200,"chem":"LiFePO₄","solar":900,"source":"https://www.bluettipower.eu/pages/ac300ac200max","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 1000 Pro (JE-1000B, EU)","wh":1002,"w":1000,"chem":"NMC","solar":800,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682967554331-Explorer-1000-Pro-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 1500 Pro (JE-1500B, EU)","wh":1512,"w":1800,"chem":"NMC","solar":1400,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682969159963-Explorer-1500-Pro-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 2000 Pro (JE-2000A, EU)","wh":2160,"w":2200,"chem":"NMC","solar":1400,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682992874779-Explorer-2000-Pro-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 3000 Pro (JE-3000A, EU)","wh":3024,"w":3000,"chem":"NMC","solar":1400,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682971076379-Explorer-3000-Pro-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"EB55","wh":537,"w":700,"chem":"LiFePO4","solar":200,"source":"https://www.bluettipower.eu/products/bluetti-eb55-power-station","verified":true,"verifiedDate":"2026-11-29","lifecycle":"discontinued","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"EB70","wh":716,"w":1000,"chem":"LiFePO4","solar":200,"source":"https://www.bluettipower.eu/products/bluetti-poweroak-eb70","verified":true,"verifiedDate":"2026-11-29","lifecycle":"discontinued","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC60","wh":403,"w":600,"chem":"LiFePO4","solar":200,"source":"https://www.bluettipower.eu/pages/ac60","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC60P","wh":504,"w":600,"chem":"LiFePO4","solar":200,"source":"https://www.bluettipower.eu/da/products/ac60p","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC240","wh":1536,"w":2400,"chem":"LiFePO4","solar":1200,"source":"https://www.bluettipower.eu/pages/ac240","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC240P","wh":1843,"w":2400,"chem":"LiFePO4","solar":1200,"source":"https://www.bluettipower.eu/pages/ac240","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC200P","wh":2000,"w":2000,"chem":"LiFePO4","solar":700,"source":"https://www.bluettipower.eu/products/bluetti-ac200p-power-station","verified":true,"verifiedDate":"2026-11-29","lifecycle":"discontinued","photo":null,"photoStatus":"awaiting-permission"},{"brand":"BLUETTI","model":"AC180T (2 батареї)","wh":1433.6,"w":1800,"chem":"LiFePO4","solar":500,"source":"https://www.bluettipower.eu/pages/swapsolar","verified":true,"verifiedDate":"2026-11-29","notes":"1800 Вт лише з двома батареями; одна батарея — 1200 Вт.","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 240 (EU)","wh":241.9,"w":200,"chem":"Li-ion","solar":null,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682941687963-Explorer-240-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 500 (EU)","wh":518.4,"w":500,"chem":"Li-ion","solar":null,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682931554075-Explorer-500-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"Jackery","model":"Explorer 1000 (EU)","wh":1002,"w":1000,"chem":"Li-ion","solar":null,"source":"https://helpcenter.eu.jackery.com/hc/en-gb/articles/52682932614171-Explorer-1000-Basic-Information","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 260 Gen4","wh":256,"w":300,"chem":"LiFePO4","solar":140,"source":"https://manuals.ecoflow.com/us/product/river-gen4-portable-power-station?lang=en_US","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"RIVER 520 Gen4","wh":512,"w":500,"chem":"LiFePO4","solar":140,"source":"https://manuals.ecoflow.com/us/product/river-gen4-portable-power-station?lang=en_US","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"},{"brand":"EcoFlow","model":"DELTA 3 Classic","wh":1024,"w":1800,"chem":"LiFePO4","solar":500,"source":"https://manuals.ecoflow.com/eu/product/delta-3-classic?lang=de_DE","verified":true,"verifiedDate":"2026-11-29","photo":null,"photoStatus":"awaiting-permission"}];
+let prices={
+  "EcoFlow|DELTA 3": {
+    "uah": 32999,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180P": {
+    "uah": 37799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Max": {
+    "uah": 53499,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 100 V2": {
+    "uah": 29999,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 2": {
+    "uah": 31799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Classic": {
+    "uah": 30599,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC70P": {
+    "uah": 26999,
+    "shop": "Foxtrot",
+    "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 200 V2": {
+    "uah": 64999,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/ua/zarjadna-stancija-universal-na-bluetti-elite-200-v2-2600-vt-2073-6-vt-god.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC50P": {
+    "uah": 19999,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200PL": {
+    "uah": 56999,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 30 V2": {
+    "uah": 15504,
+    "shop": "Bluetti.energy",
+    "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Pro 3": {
+    "uah": 139990,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-pro-3-4096wh-7000w-efdeltapro3-eu-cbox/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Pro": {
+    "uah": 109990,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-pro-3600wh-1125000mah-black-deltapro-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|RIVER 2 Max": {
+    "uah": 22360,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-river-2-max-512wh-102400mah-500w-eu-river2max/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 2 Max": {
+    "uah": 55999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-2-max-2048wh-2400w-black-efdelta2max-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Max Plus": {
+    "uah": 69999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-max-plus-2048wh-3000w-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 Plus": {
+    "uah": 37999,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-plus-1024wh-1800w-ef_delta3plus-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA 3 1500": {
+    "uah": 46066,
+    "shop": "ecoflow.com.ua",
+    "url": "https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-delta-3-1500-1536wh-1800w-efdelta1500-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|RIVER 2 Pro": {
+    "uah": 30999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-2-pro-768-vthod/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 3 Plus": {
+    "uah": 18999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-3-plus/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 260 Gen4": {
+    "uah": 15999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/efr260g4-h-eu-cb/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 520 Gen4": {
+    "uah": 24999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/efr520g4-h-eu-cb/",
+    "date": "2026-11-29",
+    "status": "expected"
+  },
+  "EcoFlow|RIVER 2": {
+    "uah": 14999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-2-256-vthod/",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "EcoFlow|RIVER 3": {
+    "uah": 15999,
+    "shop": "EcoFlow Ukraine",
+    "url": "https://ecoflowukraine.com/zariadna-stantsiia-ecoflow-river-3/",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "Jackery|Explorer 1000 Plus (JE-1000C, EU)": {
+    "uah": 63999,
+    "shop": "Power Solutions",
+    "url": "https://www.powersol.com.ua/uk/product/jackery-explorer-1000-plus-portatyvna-elestrostancziya-1264-vt%C2%B7god-2000-vt/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 Plus (JE-2000C, EU)": {
+    "uah": 105999,
+    "shop": "Power Solutions",
+    "url": "https://www.powersol.com.ua/uk/product/jackery-explorer-2000-plus-portatyvna-elestrostancziya-2042-8-vt%C2%B7god-3000-vt/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "FOSSiBOT|F2400": {
+    "uah": 48832,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f2400",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "FOSSiBOT|F1800": {
+    "uah": 29999,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f1800",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "FOSSiBOT|F1200": {
+    "uah": 29900,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f1200",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "FOSSiBOT|F3600 Pro": {
+    "uah": 95999,
+    "shop": "FOSSiBOT Україна",
+    "url": "https://fossi-bot.com.ua/ua/products/f3600",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "OUKITEL|P1000E Plus": {
+    "uah": 29170,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p1000e-plus/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 26499,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p1000e-plus/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 12,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P2001 Plus": {
+    "uah": 42845,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-plus/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 43999,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-plus/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 1,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P2001 Pro": {
+    "uah": 48620,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 44999,
+        "shop": "ENERIUM",
+        "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p2001e-pro/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "warrantyMonths": 1,
+        "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ]
+  },
+  "OUKITEL|P5000 Pro": {
+    "uah": 105330,
+    "shop": "ENERIUM",
+    "url": "https://enerium.com.ua/zariadna-stantsiia-oukitel-p5000-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 1,
+    "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "AFERIY|P010": {
+    "uah": 19900,
+    "shop": "AFERIYUA",
+    "url": "https://aferiy.pp.ua/product/20258833-zaryadna-stantsiya-aferiy.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця.",
+    "warrantyMonths": 60,
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "AFERIY|P210": {
+    "uah": 43900,
+    "shop": "AFERIYUA",
+    "url": "https://aferiy.pp.ua/product/20234016-zaryadna-stantsiya-aferiy.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця.",
+    "warrantyMonths": 60,
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 1000 v2": {
+    "uah": 27400,
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-jackery-explorer-1000-v2-21-0001-000221/",
+    "shop": "OpenShop",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 40613,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35046-zaryadna-stanciya-jackery-explorer-1000-v2-21-0001-000221/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Jackery|Explorer 1000 (EU)": {
+    "uah": 22140,
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-1000eu",
+    "shop": "Portativka",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 35257,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35148-zaryadna-stanciya-jackery-explorer-1000eu-pb930982/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Jackery|Explorer 300 Plus": {
+    "uah": 18296,
+    "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
+    "shop": "iCenter",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 20134,
+        "shop": "Akslab",
+        "url": "https://akslab.com.ua/35147-zaryadna-stanciya-jackery-explorer-300-plus-21-0001-000010/",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
+      }
+    ]
+  },
+  "Pecron|E600LFP": {
+    "uah": 18890,
+    "shop": "Pecron Україна",
+    "url": "https://pecron.com.ua/product/pecron-e600lfp",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Уточнити наявність",
+    "warrantyMonths": 12
+  },
+  "Pecron|E1500LFP": {
+    "uah": 37999,
+    "shop": "Pecron Україна",
+    "url": "https://pecron.com.ua/product/pecron-e1500lfp",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Уточнити наявність",
+    "warrantyMonths": 12
+  },
+  "DJI|Power 1000": {
+    "uah": 28340,
+    "shop": "Zapas",
+    "url": "https://zapas1.com.ua/products/dji-dji-power-1000-dym1000h",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Суперечливі статуси: наявність / під замовлення"
+  },
+  "DJI|Power 2000": {
+    "uah": 41390,
+    "shop": "Zapas",
+    "url": "https://zapas1.com.ua/products/dji-power-2000-dym2000h",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "note": "Суперечливі статуси: наявність / під замовлення"
+  },
+  "Zendure|SuperBase V4600": {
+    "uah": 106469,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zendure-superbase-v4600-zdsbv4600-gy-eu-zaryadnaya-stantsiya/",
+    "status": "expected",
+    "date": "2026-11-29",
+    "warrantyMonths": 12
+  },
+  "Zendure|SuperBase V6400": {
+    "uah": 150289,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zendure-superbase-v6400-zdsbv6400-zaryadnaya-stantsiya/",
+    "status": "expected",
+    "date": "2026-11-29",
+    "warrantyMonths": 12
+  },
+  "DaranEner|NEO2000 (EU)": {
+    "uah": 39000,
+    "shop": "DaranEner",
+    "url": "https://daranener.com.ua/product/portativna-elektrostanciya-daranener-neo2000-2000-vt-2073-6-vt-god/",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "warrantyMonths": 24
+  },
+  "BLUETTI|AC70": {
+    "uah": 31999,
+    "shop": "Rozetka / KucLTD",
+    "url": "https://rozetka.com.ua/ua/470618094/p470618094/",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180": {
+    "uah": 77570,
+    "shop": "Rozetka / WattPoint",
+    "url": "https://rozetka.com.ua/ua/611304611/p611304611/",
+    "status": "unknown",
+    "date": "2026-11-29",
+    "sourceAgeDays": 14
+  },
+  "BLUETTI|AC50B": {
+    "uah": 23275,
+    "shop": "Rozetka / MiglioreShop",
+    "url": "https://rozetka.com.ua/ua/459551259/p459551259/",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "sourceAgeDays": 0
+  },
+  "BLUETTI|EB3A": {
+    "uah": 17999,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/zarjadnaja-stancija-universal-naja-bluetti-600w-eb3a.html",
+    "status": "out_of_stock",
+    "date": "2026-11-29",
+    "sourceAgeDays": 0
+  },
+  "BLUETTI|Elite 300": {
+    "uah": 76599,
+    "shop": "Comfy",
+    "url": "https://comfy.ua/zarjadna-stancija-universalna-bluetti-elite-300-2400-vtcom-3014dot4-vt-god.html",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 240 v2": {
+    "uah": 13099,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-240-v2/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 500 v2": {
+    "uah": 15999,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-500-v2-21-0001-000275/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 v2": {
+    "uah": 43099,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-2000-v2-21-0001-000267/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 12,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 3000 v2": {
+    "uah": 84807,
+    "shop": "OpenShop / Карамба",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-3000-v2-21-0001-000312/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "warrantyMonths": 24,
+    "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200L": {
+    "uah": 69000,
+    "shop": "Zelen Store",
+    "url": "https://zelen-store.com.ua/zarjadna-stancija-bluetti-ac200l-2400w-1962",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "warrantyMonths": 3,
+    "note": "Ціна на товарній сторінці, наявність уточнюється."
+  },
+  "Anker|SOLIX C800": {
+    "uah": 29079,
+    "shop": "TOUCH",
+    "url": "https://touch.com.ua/ua/item/zaryadnaya-stantsiya-anker-solix-c800-a1753/",
+    "date": "2026-11-29",
+    "status": "expected",
+    "sourceAgeDays": 0
+  },
+  "Anker|SOLIX C1000 (A1761, EU)": {
+    "uah": 45600,
+    "url": "https://rozetka.com.ua/ua/634508552/p634508552/",
+    "shop": "Rozetka / Pow_in_UA",
+    "status": "in_stock",
+    "date": "2026-11-29",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 41989,
+        "shop": "SEREN",
+        "url": "https://seren.com.ua/product/zariadna-stantsiia-anker-solix-c1000-a1761311",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "sourceAgeDays": 14
+      }
+    ]
+  },
+  "Anker|SOLIX C1000 Gen 2": {
+    "uah": 37116,
+    "shop": "Sota Store",
+    "url": "https://sota.store/ua/zaryadna-stanciya-anker-solix-c1000-gen-2-283663.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "note": "На віддаленому складі продавця.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Anker|SOLIX F3800": {
+    "uah": 129999,
+    "shop": "Портатив",
+    "url": "https://portativ.ua/ua/product_40792.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 3
+  },
+  "Anker|SOLIX C800 Plus": {
+    "uah": 32899,
+    "shop": "Lifovolt",
+    "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "5 днів"
+  },
+  "Anker|535 PowerHouse": {
+    "uah": 19999,
+    "shop": "АТЛ",
+    "url": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 14
+  },
+  "Anker|SOLIX F1200 (PowerHouse 757)": {
+    "uah": 48000,
+    "shop": "MEGASLON",
+    "url": "https://megaslon.com.ua/ua/portatyvnaia-zariadnaia-stantsyia-anker-solix-f1200-powerhouse-757-1229wh-1500w/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|Elite 10": {
+    "uah": 7200,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/bluetti-elite-10",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "3 дні"
+  },
+  "BLUETTI|Elite 400": {
+    "uah": 94246,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-bluetti-elite-400-p-el400-eu-gy-bl-010/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC200MAX": {
+    "uah": 83469,
+    "shop": "АЛЛО",
+    "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-bluetti-ac200max-2-3.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|EB55": {
+    "uah": 29316,
+    "shop": "Avtolebedka",
+    "url": "https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC60": {
+    "uah": 30055,
+    "shop": "iCenter",
+    "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки",
+    "history": [
+      {
+        "uah": 30253,
+        "shop": "iCenter",
+        "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "sourceAgeDays": 4
+      }
+    ]
+  },
+  "BLUETTI|AC60P": {
+    "uah": 23480,
+    "shop": "Quanta",
+    "url": "https://www.quanta.com.ua/product/zariadna-stantsiia-bluetti-ac60p-504-vt-ch-zaryadnaya-s",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 14,
+    "note": "Продавець показує ціну та кошик. Наявність уточнюється."
+  },
+  "BLUETTI|AC240": {
+    "uah": 71123,
+    "shop": "YA.UA",
+    "url": "https://ya.ua/product/zariadna-stanciia-bluetti-ac240-power-station-59109/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла.",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько місяця",
+    "history": [
+      {
+        "uah": 71123,
+        "shop": "YA.UA",
+        "url": "https://ya.ua/product/zariadna-stanciia-bluetti-ac240-power-station-59109/",
+        "date": "2026-11-29",
+        "status": "in_stock"
+      }
+    ]
+  },
+  "BLUETTI|AC240P": {
+    "uah": 57559,
+    "shop": "Brain",
+    "url": "https://brain.com.ua/ukr/Zaryadna_stanciya_BLUETTI_AC240P_1843Wh_AC240P-p1148754.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "note": "Історична ціна зі збереженої сторінки продавця."
+  },
+  "BLUETTI|AC200P": {
+    "uah": 95000,
+    "shop": "Оптикс-Про",
+    "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "BLUETTI|AC180T (2 батареї)": {
+    "uah": 26884.39,
+    "shop": "volt-moto",
+    "url": "https://volt-moto.com.ua/product/zaryadna-stancziya-bluetti-ac180t-1433-vt%25c2%25b7god-1800-vt/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 2,
+    "note": "Сторінка вказує 1433 Вт·год. Комплект із двома батареями та ціну слід підтвердити у продавця."
+  },
+  "Jackery|Explorer 1000 Pro (JE-1000B, EU)": {
+    "uah": 52819,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-jackery-explorer-1000-pro/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Jackery|Explorer 2000 Pro (JE-2000A, EU)": {
+    "uah": 43999,
+    "shop": "ITMag",
+    "url": "https://itmag.ua/ua/jackery-explorer-2000-pro/",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 0,
+    "note": "Продавець просить уточнити ціну та наявність перед оплатою."
+  },
+  "Jackery|Explorer 3000 Pro (JE-3000A, EU)": {
+    "uah": 72740,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-3000-pro",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "3 дні"
+  },
+  "Jackery|Explorer 240 (EU)": {
+    "uah": 8100,
+    "shop": "Portativka",
+    "url": "https://www.portativka-ua.shop/products/jackery-explorer-240eu",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько тижня"
+  },
+  "Anker|SOLIX C300 (AC, EU)": {
+    "uah": 21149,
+    "shop": "SEREN",
+    "url": "https://seren.com.ua/product/zariadna-stantsiia-anker-solix-c300x-a1723311-a17223z1",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 21,
+    "note": "Продавець вказує два артикули. При замовленні уточнюйте версію A17223Z1 з розетками AC."
+  },
+  "BLUETTI|AC2A": {
+    "uah": 12959.02,
+    "shop": "MSG Generators",
+    "url": "https://msg-generators.com/charging-stations/charging-stations/bluetti-ac2a-lifepo4-charging-station",
+    "date": "2026-11-29",
+    "status": "expected",
+    "sourceAgeDays": 3,
+    "note": "Під замовлення."
+  },
+  "BLUETTI|EB70": {
+    "uah": 40000,
+    "shop": "Оптикс-Про",
+    "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "близько тижня"
+  },
+  "Jackery|Explorer 500 (EU)": {
+    "uah": 28286.9,
+    "shop": "Епіцентр / MyApple",
+    "url": "https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-jackery-explorer-500eu-pb930975-1f10dd74-09ee-65cc-8639-8ff67daa92b9.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Anker|SOLIX F2000": {
+    "uah": 79999,
+    "shop": "Generac",
+    "url": "https://generac.in.ua/zaryadna-stantsiya-anker-solix-f2000-2048wh-ac-2300w-100w-2xpd-3xusb-1xcar-mppt",
+    "date": "2026-11-29",
+    "status": "out_of_stock"
+  },
+  "OUKITEL|P800E": {
+    "uah": 16990,
+    "shop": "Rozetka / Sklep",
+    "url": "https://rozetka.com.ua/ua/571114546/p571114546/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "OUKITEL|P2001E": {
+    "uah": 37200,
+    "shop": "Shop Security",
+    "url": "https://shop-security.com.ua/portativna-zaryadna-stantsiya-oukitel-p2001e-2000w-2000wh",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 21
+  },
+  "FOSSiBOT|F800": {
+    "uah": 15950,
+    "shop": "Ohrana.ua",
+    "url": "https://ohrana.ua/uk/zaryadnaya-stantsiya-fossibot-f800.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 2
+  },
+  "ALLPOWERS|R600": {
+    "uah": 16999,
+    "shop": "ДНІПРО КОМФОРТ",
+    "url": "https://dneprkomfort.dp.ua/uk/zaryadna-stanciya-allpowers-r600-600w-299wh-r600",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "ALLPOWERS|S700": {
+    "uah": 16799,
+    "shop": "SEREN",
+    "url": "https://seren.com.ua/product/zariadna-stantsiia-allpowers-s700w-606-vt-ch-zaryadnaya-s",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 21,
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла."
+  },
+  "ALLPOWERS|R1500": {
+    "uah": 31999,
+    "shop": "iPeople",
+    "url": "https://ipeople.ua/products/zaryadna-stanciya-allpowers-r1500",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 4 днів"
+  },
+  "ALLPOWERS|R4000": {
+    "uah": 106035,
+    "shop": "Volis",
+    "url": "https://volis.com.ua/zariadna-stantsiia-allpowers-r4000-4000w-3456wh-r4000/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 7 днів"
+  },
+  "DJI|Power 500": {
+    "uah": 22396,
+    "shop": "StoreinUA",
+    "url": "https://tehko.com/products/zariadna-stanciia-dji-power-500/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 7 днів"
+  },
+  "Pecron|E2000LFP": {
+    "uah": 50372,
+    "shop": "MyTechnics",
+    "url": "https://mytechnics.com.ua/ua/zaryadnaya-stanciya-pecron-e2000lfp-1920wh-e2000lfp.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 21
+  },
+  "EcoFlow|DELTA 3 Ultra": {
+    "uah": 99799,
+    "shop": "Advanto",
+    "url": "https://advanto.com.ua/product/ecoflow-delta-3-ultra-eu-version-efdelta3u-eu-ecoflow-delta-3-ultra-eu-99a817",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "до 6 днів"
+  },
+  "EcoFlow|DELTA 3 Ultra Plus": {
+    "uah": 122716,
+    "shop": "OpenShop",
+    "url": "https://openshop.ua/zaryadna-stantsiya-ecoflow-delta-3-ultra-plus-ef-dl-h02-3up-efdelta3uplus-eu/",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "Powerness|Hiker U1000 (EU)": {
+    "uah": 25999,
+    "shop": "COMFY",
+    "url": "https://comfy.ua/ua/zarjadnaja-stancija-universal-naja-powerness-hiker-u1000.html",
+    "date": "2026-11-29",
+    "status": "out_of_stock",
+    "sourceAgeDays": 14
+  },
+  "EcoFlow|DELTA Max 1600": {
+    "uah": 91000,
+    "shop": "Епіцентр",
+    "url": "https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-ecoflow-delta-max-1600-1612-vt-god-1f0f799c-1edd-6ac4-9c74-e9320592c654.html",
+    "date": "2026-11-29",
+    "status": "in_stock",
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "копія за день перевірки"
+  },
+  "EcoFlow|DELTA Max 2000": {
+    "uah": 60999,
+    "shop": "Prom.ua",
+    "url": "https://prom.ua/ua/p3134231617-zaryadnaya-stantsiya-ecoflow.html",
+    "date": "2026-11-29",
+    "status": "unknown",
+    "sourceAgeDays": 14,
+    "stockCheckNote": "Наявність потребує повторної перевірки. Остання доступна копія сторінки продавця застаріла."
+  }
 };
 const definitions=[['Wi-Fi роутер',12],['Оптичний термінал (ONU)',5],['LED-освітлення',20],['Ноутбук',60],['Телевізор',100],['Холодильник',150],['Монітор',35],['Газовий котел',120],['Смартфон',15],['Настільний ПК',250],['Електрочайник',1800]];
 const presets={flat:['Wi-Fi роутер','Оптичний термінал (ONU)','LED-освітлення','Холодильник'],house:['Wi-Fi роутер','LED-освітлення','Газовий котел','Холодильник'],work:['Wi-Fi роутер','Оптичний термінал (ONU)','Ноутбук','Монітор']};
@@ -77,15 +1008,38 @@ $('save').onclick=()=>{try{localStorage.setItem('energopomichnyk-v1',JSON.string
 try{const raw=localStorage.getItem('energopomichnyk-v1');if(raw){const p=JSON.parse(raw);if(p&&presets[p.scenario]&&[4,6,8,12].includes(p.hours)&&Array.isArray(p.selected)&&p.selected.every(n=>definitions.some(d=>d[0]===n))&&p.values){scenario=p.scenario;hours=p.hours;budget=Number(p.budget)||0;if(p.customBudget!==undefined)$('customBudget').value=p.customBudget;selected=new Set(p.selected);for(const [n] of definitions){const v=p.values[n];if(v&&Number.isFinite(v.w)&&Number.isFinite(v.h)&&Number.isInteger(v.qty))values[n]=v}choose('scenarios','scenario',scenario);choose('hours','hours',hours);choose('budgets','budget',budget);if(p.settings)for(const k of ['eff','dod','reserve','surge'])if(p.settings[k]!==undefined)$(k).value=p.settings[k];renderDevices()}}}catch(e){}
 for(const brand of [...new Set(stations.map(x=>x.brand))].sort()){const o=document.createElement('option');o.value=brand;o.textContent=brand;$('brand').append(o)}
 for(const id of ['brand','search','filter'])$(id).addEventListener('input',renderCards);
+if (location.protocol === 'https:' || location.protocol === 'http:') {
+ fetch('./prices.json', {cache:'no-cache'})
+  .then(response=>{if(!response.ok)throw new Error('Price snapshot unavailable');return response.json()})
+  .then(snapshot=>{
+   const entries=Object.entries(snapshot);
+   if(entries.length!==Object.keys(prices).length||!entries.every(([key,offer])=>
+    Object.hasOwn(prices,key)&&Number.isFinite(offer?.uah)&&offer.uah>0&&
+    typeof offer.url==='string'&&offer.url.startsWith('https://')))return;
+   prices=snapshot;
+   if(last)renderCards();
+  })
+  .catch(()=>{ /* The embedded snapshot supports offline use. */ });
+}
 function priceFor(s){return prices[s.brand+'|'+s.model]||null}
 function state(s){if(!last)return 'unknown';if(s.wh<last.wh||s.w<last.power)return 'fail';if(!s.verified||last.motor||last.surge)return 'check';return 'candidate'}
+function hasCheckedStock(price){
+ return price.status==='in_stock'&&Boolean(price.availabilityCheckedOn);
+}
 function category(s){
  const p=priceFor(s), technical=s.wh>=last.wh&&s.w>=last.power;
  if(!s.verified)return 'unverified';
+ if(p&&!hasCheckedStock(p))return 'other';
  if(technical&&!p)return 'unknown';
  if(technical&&p)return !last.budget||p.uah<=last.budget?'fit':'over';
  if(p&&last.budget&&p.uah<=last.budget&&s.w>=last.power)return 'budget';
  return 'other';
+}
+function stationMedia(s){
+ const box=document.createElement('div');box.className='station-media';
+ const fallback=()=>{box.replaceChildren();const p=document.createElement('div');p.className='station-placeholder';p.innerHTML='<svg viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="12" y="17" width="56" height="36" rx="6"/><path d="M29 17V10h22v7M42 21l-10 14h9l-3 12 12-17h-10z"/></svg>Фото поки недоступне';box.append(p)};
+ const photo=s.photo;if(!photo||s.photoStatus!=='approved'||!photo.url||!photo.license||!photo.source){fallback();return box;}
+ const img=document.createElement('img');img.alt=s.brand+' '+s.model;img.loading='lazy';img.decoding='async';img.width=320;img.height=148;img.addEventListener('error',fallback,{once:true});img.src=photo.url;box.append(img);return box;
 }
 function renderCards(){
  if(!last)return;
@@ -93,19 +1047,27 @@ function renderCards(){
  const fits=stations.filter(s=>category(s)==='fit');
  const status=$('recommendStatus');status.replaceChildren();
  const heading=document.createElement('strong');heading.textContent=fits.length?'Знайдено '+fits.length+' попередньо відповідних моделей':'Не знайдено відповідної зарядної станції';status.append(heading);
- const message=document.createElement('p');message.textContent=fits.length?'За звіреними характеристиками та історичними цінами. Поточна ціна, наявність і сумісність потребують перевірки.':'За наявними звіреними характеристиками та відомими історичними цінами не знайдено моделі, яка відповідає всім умовам. Це не означає, що таких станцій немає на ринку.';status.append(message);
+ const message=document.createElement('p');message.textContent=fits.length?'За звіреними характеристиками та пропозиціями, наявність яких підтверджено під час останньої перевірки. Перед замовленням уточни ціну, наявність і сумісність.':'Серед пропозицій із підтвердженою наявністю немає станції, яка відповідає всім умовам. Інші моделі можна переглянути в повному каталозі.';status.append(message);
  if(!fits.length){const tip=document.createElement('p');tip.textContent='Спробуй збільшити бюджет, зменшити час автономності або кількість приладів.';status.append(tip);const actions=document.createElement('div');actions.className='toolbar';for(const [label,value] of [['Варіанти в бюджеті','budget'],['Дорожчі варіанти','over'],['Ціна невідома','unknown']]){const btn=document.createElement('button');btn.className='secondary';btn.textContent=label+' ('+stations.filter(s=>category(s)===value).length+')';btn.onclick=()=>{$('filter').value=value;$('brand').value='';$('search').value='';renderCards()};actions.append(btn)}status.append(actions);}
  let list=stations.filter(s=>(!brand||s.brand===brand)&&(!term||(s.brand+' '+s.model).toLowerCase().includes(term))&&(mode==='all'||(mode==='verified'?s.verified:category(s)===mode)));
  list.sort((a,b)=>mode==='budget'?b.wh-a.wh:(priceFor(a)?.uah??Infinity)-(priceFor(b)?.uah??Infinity)||Math.abs(a.wh-last.wh)-Math.abs(b.wh-last.wh));
  $('matches').textContent=list.length+' моделей · '+stations.filter(s=>s.verified).length+' із '+stations.length+' мають звірені характеристики';
 const root=$('cards');root.replaceChildren();if(!list.length){const empty=document.createElement('p');empty.className='sub';empty.textContent='У цій категорії за вибраними фільтрами моделей не знайдено.';root.append(empty);}
  for(const s of list){
-  const card=document.createElement('article');card.className='result';const title=document.createElement('h3');title.textContent=s.brand+' '+s.model;card.append(title);
+  const card=document.createElement('article');card.className='result';card.append(stationMedia(s));const title=document.createElement('h3');title.textContent=s.brand+' '+s.model;card.append(title);
   const verdict=document.createElement('div');verdict.className='tag';const st=state(s);verdict.textContent=st==='fail'?'Не відповідає потрібній ємності або потужності':st==='candidate'?'Попередньо відповідає розрахунку':'Потрібна додаткова перевірка';card.append(verdict);
   const info=document.createElement('p');info.textContent=fmt(s.wh)+' Вт·год · '+fmt(s.w)+' Вт · '+(s.verified?'характеристики звірені':'характеристики попередні');card.append(info);
   if(s.w>=last.power&&last.energy>0){const runtime=document.createElement('p');const avg=last.energy/last.hours;runtime.textContent='Орієнтовна автономність (без додаткового запасу): '+(s.wh*last.eff*last.dod/avg).toLocaleString('uk-UA',{maximumFractionDigits:1})+' год за повторення цього профілю';card.append(runtime)}
   const price=priceFor(s);const pr=document.createElement('p');pr.className='price';pr.textContent=price?fmt(price.uah)+' грн*':'Ціна невідома';card.append(pr);
-  if(price){const hint=document.createElement('p');hint.className='fine';hint.textContent='*Історична ціна '+price.date+', не підтверджена зараз';card.append(hint)}
+  if(price){
+   const hint=document.createElement('p');hint.className='fine';
+   const availability={in_stock:'В наявності',expected:'Очікується',out_of_stock:'Немає в наявності'}[price.status]||'Наявність невідома';
+   const verification=price.stockCheckNote||(price.availabilityCheckedOn
+    ?availability+' за даними продавця. Перевірено '+price.availabilityCheckedOn+'. Давність копії сторінки: '+price.availabilitySourceAge+'.'
+    :availability+' за даними магазину на '+price.date+'.');
+   hint.textContent='*'+price.shop+' · '+verification+' Перевір перед покупкою.';card.append(hint);
+   const link=document.createElement('a');link.href=price.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Перейти до товару';card.append(link);
+  }
   if(last.budget&&price&&price.uah>last.budget){const note=document.createElement('p');note.className='fine';note.textContent='За історичною ціною бракує '+fmt(price.uah-last.budget)+' грн';card.append(note)}
   const bottom=document.createElement('div');bottom.className='bottom';const check=document.createElement('label');const cb=document.createElement('input');cb.type='checkbox';cb.checked=compare.has(s.brand+'|'+s.model);cb.addEventListener('change',()=>{const key=s.brand+'|'+s.model;if(cb.checked&&compare.size>=4){cb.checked=false;alert('Максимум 4 моделі');return}cb.checked?compare.add(key):compare.delete(key);renderCompare()});check.append(cb,' Порівняти');bottom.append(check);
   if(s.verified){const link=document.createElement('a');link.href=s.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Характеристики виробника';link.style.display='block';link.style.marginTop='8px';bottom.append(link)}
