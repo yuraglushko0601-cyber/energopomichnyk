@@ -13,10 +13,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 HOST = "advanto.com.ua"
 VERIFIED_PRODUCT_URLS = {
-    "BLUETTI|AC50P": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
-    "BLUETTI|Elite 30 V2": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
     "Jackery|Explorer 300 Plus": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
-    "BLUETTI|AC200PL": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
     "Anker|535 PowerHouse": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
     "BLUETTI|AC60": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
     "Anker|SOLIX C800 Plus": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",

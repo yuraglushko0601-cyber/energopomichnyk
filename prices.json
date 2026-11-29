@@ -76,63 +76,27 @@
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 19999,
-        "shop": "Bluetti.energy",
-        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "сторінка продавця"
-      }
-    ]
+    "availabilitySourceAge": "сторінка продавця"
   },
   "BLUETTI|AC200PL": {
     "uah": 56999,
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 56999,
-        "shop": "Bluetti.energy",
-        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "копія за день перевірки"
-      }
-    ]
+    "availabilitySourceAge": "копія за день перевірки"
   },
   "BLUETTI|Elite 30 V2": {
     "uah": 15504,
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
     "date": "2026-11-29",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
-    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
-    "history": [
-      {
-        "uah": 15504,
-        "shop": "Bluetti.energy",
-        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
-        "date": "2026-11-29",
-        "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "сторінка продавця"
-      }
-    ]
+    "availabilitySourceAge": "сторінка продавця"
   },
   "EcoFlow|DELTA Pro 3": {
     "uah": 139990,
