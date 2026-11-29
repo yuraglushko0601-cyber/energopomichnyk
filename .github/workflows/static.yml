@@ -46,6 +46,26 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
+      - name: Probe additional merchants without changing offers
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          from concurrent.futures import ThreadPoolExecutor
+          from refresh_catalog_prices import fetch_offer
+          offers = json.load(open('prices.json'))
+          def check(key):
+              try:
+                  price, status = fetch_offer(offers[key]['url'])
+                  print(f'MERCHANT_OK {key} | {price:g} | {status}')
+              except Exception as error:
+                  detail = getattr(error, 'stderr', None)
+                  if isinstance(detail, bytes):
+                      detail = detail.decode(errors='replace').strip()
+                  print(f'MERCHANT_SKIP {key} | {detail or str(error)}')
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              list(pool.map(check, ['BLUETTI|AC50P', 'BLUETTI|AC200PL', 'BLUETTI|Elite 30 V2', 'Jackery|Explorer 300 Plus', 'Anker|SOLIX C800 Plus', 'Anker|535 PowerHouse', 'BLUETTI|EB55', 'BLUETTI|AC60', 'BLUETTI|AC200P', 'BLUETTI|EB70', 'FOSSiBOT|F800']))
+          PYTHON
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Prepare static files
