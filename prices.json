@@ -234,13 +234,13 @@
     "availabilitySourceAge": "копія за день перевірки"
   },
   "FOSSiBOT|F2400": {
-    "uah": 48832,
+    "uah": 48832.0,
     "shop": "FOSSiBOT Україна",
     "url": "https://fossi-bot.com.ua/ua/products/f2400",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "FOSSiBOT|F1800": {
     "uah": 27999,
@@ -261,13 +261,13 @@
     ]
   },
   "FOSSiBOT|F1200": {
-    "uah": 29900,
+    "uah": 29900.0,
     "shop": "FOSSiBOT Україна",
     "url": "https://fossi-bot.com.ua/ua/products/f1200",
     "date": "2026-11-29",
     "status": "out_of_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "FOSSiBOT|F3600 Pro": {
     "uah": 95999,
