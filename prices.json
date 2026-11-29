@@ -76,27 +76,63 @@
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
     "date": "2026-11-29",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 19999,
+        "shop": "Bluetti.energy",
+        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-29",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "BLUETTI|AC200PL": {
     "uah": 56999,
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
     "date": "2026-11-29",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "копія за день перевірки",
+    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 56999,
+        "shop": "Bluetti.energy",
+        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac200pl-2304wh-2400w-eu-1267230",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-29",
+        "availabilitySourceAge": "копія за день перевірки"
+      }
+    ]
   },
   "BLUETTI|Elite 30 V2": {
     "uah": 15504,
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
     "date": "2026-11-29",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "stockCheckNote": "Наявність не підтверджено 2026-11-29. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 15504,
+        "shop": "Bluetti.energy",
+        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-elite-30-v2-black-288wh-600w-eu-1448012",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-29",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "EcoFlow|DELTA Pro 3": {
     "uah": 139990,
@@ -414,13 +450,13 @@
     ]
   },
   "Jackery|Explorer 300 Plus": {
-    "uah": 18296,
+    "uah": 18296.0,
     "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
     "shop": "iCenter",
     "status": "in_stock",
     "date": "2026-11-29",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
+    "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
         "uah": 20134,
@@ -634,21 +670,22 @@
     "sourceAgeDays": 3
   },
   "Anker|SOLIX C800 Plus": {
-    "uah": 32899,
+    "uah": 32899.0,
     "shop": "Lifovolt",
     "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Anker|535 PowerHouse": {
-    "uah": 19999,
+    "uah": 19999.0,
     "shop": "АТЛ",
     "url": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
     "date": "2026-11-29",
     "status": "out_of_stock",
-    "sourceAgeDays": 14
+    "availabilityCheckedOn": "2026-11-29",
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Anker|SOLIX F1200 (PowerHouse 757)": {
     "uah": 48000,
@@ -687,22 +724,22 @@
     "availabilitySourceAge": "копія за день перевірки"
   },
   "BLUETTI|EB55": {
-    "uah": 29316,
+    "uah": 29316.0,
     "shop": "Avtolebedka",
     "url": "https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC60": {
-    "uah": 30055,
+    "uah": 30055.0,
     "shop": "iCenter",
     "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
+    "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
         "uah": 30253,
@@ -751,13 +788,13 @@
     "note": "Історична ціна зі збереженої сторінки продавця."
   },
   "BLUETTI|AC200P": {
-    "uah": 95000,
+    "uah": 95000.0,
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC180T (2 батареї)": {
     "uah": 26884.39,
@@ -823,13 +860,13 @@
     "note": "Під замовлення."
   },
   "BLUETTI|EB70": {
-    "uah": 40000,
+    "uah": 40000.0,
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Jackery|Explorer 500 (EU)": {
     "uah": 28286.9,
