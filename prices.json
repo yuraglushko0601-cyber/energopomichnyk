@@ -17,6 +17,17 @@
         "availabilityCheckedOn": "2026-12-03",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
+    ],
+    "alternatives": [
+      {
+        "uah": 44909,
+        "shop": "АЛЛО / ALL2YOU",
+        "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-ecoflow-delta-3-1024wh-1800w-efdelta3-eu.html",
+        "date": "2026-11-29",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-29",
+        "availabilitySourceAge": "сторінка продавця"
+      }
     ]
   },
   "BLUETTI|AC180P": {
@@ -77,6 +88,17 @@
         "availabilityCheckedOn": "2026-12-03",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
+    ],
+    "alternatives": [
+      {
+        "uah": 33999,
+        "shop": "Rozetka",
+        "url": "https://rozetka.com.ua/ua/bluetti-el100v2-eu-gy-20/p613974107/",
+        "date": "2026-12-04",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-04",
+        "availabilitySourceAge": "сторінка продавця"
+      }
     ]
   },
   "EcoFlow|DELTA 2": {
@@ -117,6 +139,17 @@
         "availabilityCheckedOn": "2026-12-03",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
+    ],
+    "alternatives": [
+      {
+        "uah": 36799,
+        "shop": "Rozetka / Uni0n",
+        "url": "https://rozetka.com.ua/ua/643749407/p643749407/",
+        "date": "2026-12-04",
+        "status": "out_of_stock",
+        "availabilityCheckedOn": "2026-12-04",
+        "availabilitySourceAge": "сторінка продавця"
+      }
     ]
   },
   "BLUETTI|AC70P": {
@@ -126,7 +159,27 @@
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 26999,
+        "shop": "АЛЛО",
+        "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-bluetti-ac70p-1000-vt-864-vt-god-lifepo4.html",
+        "date": "2026-12-04",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-04",
+        "availabilitySourceAge": "сторінка продавця"
+      },
+      {
+        "uah": 30700,
+        "shop": "Rozetka / N&M Auto",
+        "url": "https://rozetka.com.ua/ua/642769235/p642769235/",
+        "date": "2026-11-30",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-30",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "BLUETTI|Elite 200 V2": {
     "uah": 64999,
@@ -144,7 +197,18 @@
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 21700,
+        "shop": "Rozetka / N&M Auto",
+        "url": "https://rozetka.com.ua/ua/642769232/p642769232/",
+        "date": "2026-11-29",
+        "status": "out_of_stock",
+        "availabilityCheckedOn": "2026-11-29",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "BLUETTI|AC200PL": {
     "uah": 56999,
@@ -335,6 +399,26 @@
         "date": "2026-11-29",
         "status": "out_of_stock"
       }
+    ],
+    "alternatives": [
+      {
+        "uah": 36999,
+        "shop": "Rozetka / Мережа можливостей",
+        "url": "https://rozetka.com.ua/ua/626635067/p626635067/",
+        "date": "2026-12-04",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-04",
+        "availabilitySourceAge": "сторінка продавця"
+      },
+      {
+        "uah": 29838,
+        "shop": "OpenShop",
+        "url": "https://openshop.ua/zaryadna-stanciya-fossibot-f1800/",
+        "date": "2026-11-28",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-28",
+        "availabilitySourceAge": "сторінка продавця"
+      }
     ]
   },
   "FOSSiBOT|F1200": {
@@ -372,6 +456,17 @@
         "status": "in_stock",
         "warrantyMonths": 12,
         "note": "Ціна зі збереженої товарної сторінки; уточніть актуальність і гарантію у продавця."
+      }
+    ],
+    "alternatives": [
+      {
+        "uah": 32999,
+        "shop": "Rozetka / PowerReady",
+        "url": "https://rozetka.com.ua/ua/639810176/p639810176/",
+        "date": "2026-11-27",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-27",
+        "availabilitySourceAge": "сторінка продавця"
       }
     ]
   },
@@ -630,7 +725,18 @@
     "warrantyMonths": 12,
     "note": "Наявність заявлена продавцем; потребує підтвердження при замовленні.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 12450,
+        "shop": "Rozetka",
+        "url": "https://rozetka.com.ua/ua/jackery-21-0001-000213/p552592776/",
+        "date": "2026-12-03",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-03",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "Jackery|Explorer 500 v2": {
     "uah": 15999,
@@ -710,7 +816,18 @@
     "status": "in_stock",
     "note": "На віддаленому складі продавця.",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "копія за день перевірки"
+    "availabilitySourceAge": "копія за день перевірки",
+    "alternatives": [
+      {
+        "uah": 32999,
+        "shop": "MTA",
+        "url": "https://mta.ua/zaryadni-stancii/343644-zarjadna-stancija-anker-solix-c1000-gen-2-a17633a1",
+        "date": "2026-12-03",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-03",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "Anker|SOLIX F3800": {
     "uah": 129999,
@@ -951,7 +1068,18 @@
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 19999,
+        "shop": "Смартс",
+        "url": "https://smarts.ua/zariadna-stantsiia-oukitel-p800e-800w-512-vthod/",
+        "date": "2026-12-02",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-02",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "OUKITEL|P2001E": {
     "uah": 37200,
@@ -977,7 +1105,18 @@
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 15900,
+        "shop": "Rozetka / Файна Знахідка",
+        "url": "https://rozetka.com.ua/ua/643247948/p643247948/",
+        "date": "2026-11-27",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-11-27",
+        "availabilitySourceAge": "сторінка продавця"
+      }
+    ]
   },
   "ALLPOWERS|S700": {
     "uah": 16799,

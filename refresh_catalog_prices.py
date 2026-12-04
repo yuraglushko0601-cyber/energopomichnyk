@@ -116,7 +116,7 @@ def refresh(key, previous, checked_on):
         updated.pop("sourceAgeDays", None)
 
     if (updated["uah"], updated["status"]) != (previous["uah"], previous["status"]):
-        snapshot = {field: value for field, value in previous.items() if field != "history"}
+        snapshot = {field: value for field, value in previous.items() if field not in {"history", "alternatives"}}
         updated["history"] = [snapshot, *previous.get("history", [])]
     print(f"{key}: {updated['uah']:g} грн, {updated['status']}")
     return key, updated
