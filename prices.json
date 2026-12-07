@@ -3,9 +3,9 @@
     "uah": 32599.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -34,9 +34,9 @@
     "uah": 36099.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -54,9 +54,9 @@
     "uah": 51699.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -74,9 +74,9 @@
     "uah": 30899.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -105,9 +105,9 @@
     "uah": 31499.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -125,9 +125,9 @@
     "uah": 30199.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -364,14 +364,23 @@
     "availabilitySourceAge": "копія за день перевірки"
   },
   "FOSSiBOT|F2400": {
-    "uah": 46862.0,
+    "uah": 45900.0,
     "shop": "FOSSiBOT Україна",
     "url": "https://fossi-bot.com.ua/ua/products/f2400",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 46862.0,
+        "shop": "FOSSiBOT Україна",
+        "url": "https://fossi-bot.com.ua/ua/products/f2400",
+        "date": "2026-12-06",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-06",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 48000.0,
         "shop": "FOSSiBOT Україна",
@@ -434,9 +443,9 @@
     "uah": 29900.0,
     "shop": "FOSSiBOT Україна",
     "url": "https://fossi-bot.com.ua/ua/products/f1200",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "out_of_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "FOSSiBOT|F3600 Pro": {
@@ -621,7 +630,7 @@
         "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
       }
     ],
-    "stockCheckNote": "Наявність не підтверджено 2026-12-06. Збережено останню відому ціну."
+    "stockCheckNote": "Наявність не підтверджено 2026-12-07. Збережено останню відому ціну."
   },
   "Pecron|E600LFP": {
     "uah": 18890,
@@ -850,18 +859,18 @@
     "uah": 32899.0,
     "shop": "Lifovolt",
     "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Anker|535 PowerHouse": {
     "uah": 19999.0,
     "shop": "АТЛ",
     "url": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "out_of_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Anker|SOLIX F1200 (PowerHouse 757)": {
@@ -904,18 +913,18 @@
     "uah": 29316.0,
     "shop": "Avtolebedka",
     "url": "https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC60": {
     "uah": 29989.0,
     "shop": "iCenter",
     "url": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
       {
@@ -977,9 +986,9 @@
     "uah": 95000.0,
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "BLUETTI|AC180T (2 батареї)": {
@@ -1049,9 +1058,9 @@
     "uah": 40000.0,
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "Jackery|Explorer 500 (EU)": {
@@ -1175,9 +1184,9 @@
     "uah": 99799.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-3-ultra-eu-version-efdelta3u-eu-ecoflow-delta-3-ultra-eu-99a817",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-12-06",
+    "availabilityCheckedOn": "2026-12-07",
     "availabilitySourceAge": "структуровані дані сторінки"
   },
   "EcoFlow|DELTA 3 Ultra Plus": {
