@@ -523,6 +523,15 @@
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
+        "shop": "МОТОБЛОК",
+        "url": "https://www.motoblok.biz/ua/catalog/14543/zaryadni-stanciyi/87767/zaryadna-stanciya-fossibot-f1800.html",
+        "uah": 27990,
+        "status": "expected",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },

@@ -32,7 +32,7 @@ VERIFIED_ALTERNATIVE_URLS = {
     "BLUETTI|AC50P": ('https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/',),
     "EcoFlow|RIVER 2 Max": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-2-max-512-vt-hod-500-vt-40522/',),
     "Anker|SOLIX C1000 Gen 2": ('https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/',),
-    "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800',),
+    "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800', 'https://www.motoblok.biz/ua/catalog/14543/zaryadni-stanciyi/87767/zaryadna-stanciya-fossibot-f1800.html',),
 }
 MAX_BYTES = 1_000_000
 AVAILABILITY = {
