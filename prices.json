@@ -480,11 +480,11 @@
       {
         "shop": "FOSSiBOT Україна",
         "url": "https://fossi-bot.com.ua/ua/products/f1800",
-        "uah": 29999,
+        "uah": 29999.0,
         "status": "out_of_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },
@@ -929,11 +929,11 @@
       {
         "shop": "Lifovolt",
         "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/",
-        "uah": 41499,
+        "uah": 41499.0,
         "status": "in_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },
@@ -1097,11 +1097,20 @@
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
     "date": "2026-12-08",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-12-08",
     "availabilitySourceAge": "структуровані дані сторінки",
-    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
     "history": [
+      {
+        "uah": 95000.0,
+        "shop": "Оптикс-Про",
+        "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
+        "date": "2026-12-08",
+        "status": "unknown",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки",
+        "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну."
+      },
       {
         "uah": 95000.0,
         "shop": "Оптикс-Про",
@@ -1181,11 +1190,20 @@
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
     "date": "2026-12-08",
-    "status": "unknown",
+    "status": "in_stock",
     "availabilityCheckedOn": "2026-12-08",
     "availabilitySourceAge": "структуровані дані сторінки",
-    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
     "history": [
+      {
+        "uah": 40000.0,
+        "shop": "Оптикс-Про",
+        "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
+        "date": "2026-12-08",
+        "status": "unknown",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки",
+        "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну."
+      },
       {
         "uah": 40000.0,
         "shop": "Оптикс-Про",
