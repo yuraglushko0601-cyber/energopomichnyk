@@ -736,7 +736,18 @@
         "note": "За даними збереженої товарної сторінки; актуальність уточнюйте у продавця."
       }
     ],
-    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну."
+    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
+    "alternatives": [
+      {
+        "shop": "Prom.ua / CLICKgo.fun",
+        "url": "https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html",
+        "uah": 25273,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "Pecron|E600LFP": {
     "uah": 18890,

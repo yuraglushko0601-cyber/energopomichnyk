@@ -15,7 +15,6 @@ HOST = "advanto.com.ua"
 VERIFIED_PRODUCT_URLS = {
     "BLUETTI|AC70P": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
     "BLUETTI|AC50P": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
-    "Jackery|Explorer 300 Plus": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
     "Anker|535 PowerHouse": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
     "BLUETTI|AC60": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
     "Anker|SOLIX C800 Plus": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c800-plus-768-vt-hod-1200-vt-40567/",
@@ -26,6 +25,7 @@ VERIFIED_PRODUCT_URLS = {
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
 VERIFIED_ALTERNATIVE_URLS = {
+    "Jackery|Explorer 300 Plus": ('https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html',),
     "BLUETTI|AC70P": ('https://bluetti.energy/zaryadna-stantsiya-bluetti-ac70p-864wh-1000w-eu-1242417',),
     "EcoFlow|DELTA 3 Classic": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/',),
     "BLUETTI|EB55": ('https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh',),
