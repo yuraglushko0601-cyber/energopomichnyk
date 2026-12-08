@@ -207,6 +207,15 @@
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
+        "uah": 27093.0,
+        "shop": "Prom.ua / Твій Дім",
+        "url": "https://prom.ua/ua/m5758488365455486446-portativnaya-zaryadnaya-stantsiya.html",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ],
     "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
@@ -311,6 +320,15 @@
         "uah": 24699.0,
         "status": "in_stock",
         "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
+        "uah": 23890.0,
+        "shop": "Prom.ua / Linka",
+        "url": "https://prom.ua/ua/m8482438170727610035-zaryadnaya-stantsiya-ecoflow.html",
+        "date": "2026-12-08",
+        "status": "in_stock",
         "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
@@ -771,7 +789,7 @@
     "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
     "alternatives": [
       {
-        "shop": "Prom.ua / CLICKgo.fun",
+        "shop": "Prom.ua",
         "url": "https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html",
         "uah": 25273.0,
         "status": "in_stock",
@@ -872,7 +890,27 @@
     "status": "out_of_stock",
     "date": "2026-11-29",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 17999.0,
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-eb3a-268-vt-hod-600-vt-40544/",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
+        "uah": 15579.0,
+        "shop": "Prom.ua / ECO-X",
+        "url": "https://prom.ua/ua/m-98624899927195772-zaryadnaya-stantsiya-bluetti.html",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "BLUETTI|Elite 300": {
     "uah": 76599,

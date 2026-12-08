@@ -47,37 +47,6 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
-      - name: Verify merchant candidates
-        run: |
-          python3 - <<'PYPROBE'
-          from concurrent.futures import ThreadPoolExecutor
-          import json
-          from refresh_catalog_prices import fetch_offer
-
-          products = [
-              ('EcoFlow|RIVER 2 Max', 'Prom.ua / Linka', 'https://prom.ua/ua/m8482438170727610035-zaryadnaya-stantsiya-ecoflow.html'),
-              ('EcoFlow|RIVER 2 Max', 'Linka', 'https://linka.com.ua/p2933510342-zaryadnaya-stantsiya-ecoflow.html'),
-              ('EcoFlow|RIVER 2 Max', 'Prom.ua / MarketA', 'https://prom.ua/ua/m-2905644824394519339-zaryadnaya-stantsiya-ecoflow.html'),
-              ('EcoFlow|RIVER 2 Pro', 'Техномаркет', 'https://www.tehnomarket.ua/zaryadni-stancii/zaryadna-stanciya-ecoflow-river-2-pro-800-vt-768-vtgod-lifepo4-river2pro.html'),
-              ('EcoFlow|RIVER 2 Pro', 'G-Store', 'https://g-store.com.ua/zaryadna-stanciya-ecoflow-river-2-pro-768-vt%C2%B7chas/'),
-              ('BLUETTI|EB3A', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-eb3a-268-vt-hod-600-vt-40544/'),
-              ('BLUETTI|EB3A', 'Дзвінок', 'https://dzvinok.ua/zaryadna-stantsiya-bluetti-eb3a-600w-268wh-lifepo4.html'),
-              ('BLUETTI|EB3A', 'Vodafone', 'https://vf.in.ua/shop/ua/catalog/product/view/id/51390/s/portativna-zaryadna-stanciya-bluetti-eb3a-600w-268wh-150266/category/1270/'),
-              ('Jackery|Explorer 300 Plus', 'SEREN', 'https://seren.com.ua/product/zariadna-stantsiia-jackery-explorer-300-plus-21-0001-21-0001-0000'),
-              ('Jackery|Explorer 300 Plus', 'ТехноЮг', 'https://technouz.com.ua/product/27737'),
-              ('Jackery|Explorer 300 Plus', 'MobilePlanet', 'https://mobileplanet.ua/ua/jackery-explorer-300-plus-21-0001-000010-336174'),
-              ('Jackery|Explorer 300 Plus', 'Епіцентр', 'https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-jackery-explorer-300-plus-300w-288wh-lifepo4-31272825-1f0ecad4-c175-6c7c-b59f-295f2a1b6aa0.html'),
-          ]
-          def probe(product):
-              try:
-                  price, status = fetch_offer(product[2])
-                  print('PAIR_OK', json.dumps([*product, price, status], ensure_ascii=False))
-              except Exception as error:
-                  print('PAIR_SKIP', product[1], error, getattr(error, 'stderr', b'').decode(errors='replace').strip())
-
-          with ThreadPoolExecutor(max_workers=3) as workers:
-              list(workers.map(probe, products))
-          PYPROBE
       - name: Setup Pages
         id: pages_setup
         uses: actions/configure-pages@v5
@@ -91,6 +60,23 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      - name: Verify Pages artifact is available
+        id: pages_artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            if artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+                 --jq '.artifacts[] | select(.expired == false) | .id') && [[ -n "$artifact" ]]; then
+              echo "Pages artifact is available: $artifact"
+              exit 0
+            fi
+            if [[ "$attempt" != 6 ]]; then
+              sleep 5
+            fi
+          done
+          echo "::error::The uploaded Pages artifact did not become visible."
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
@@ -102,6 +88,7 @@ jobs:
           SETUP: ${{ steps.pages_setup.outcome }}
           PACKAGE: ${{ steps.pages_package.outcome }}
           UPLOAD: ${{ steps.pages_upload.outcome }}
+          ARTIFACT: ${{ steps.pages_artifact.outcome }}
           DEPLOYMENT: ${{ steps.deployment.outcome }}
         run: |
           label() {
@@ -119,5 +106,6 @@ jobs:
             echo "- Налаштування GitHub Pages: $(label "$SETUP")"
             echo "- Підготовка файлів: $(label "$PACKAGE")"
             echo "- Завантаження файлів для публікації: $(label "$UPLOAD")"
+            echo "- Готовність файлів до розгортання: $(label "$ARTIFACT")"
             echo "- Розгортання на GitHub Pages: $(label "$DEPLOYMENT")"
           } >> "$GITHUB_STEP_SUMMARY"
