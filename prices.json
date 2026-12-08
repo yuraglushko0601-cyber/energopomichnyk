@@ -20,13 +20,24 @@
     ],
     "alternatives": [
       {
-        "uah": 44909,
+        "uah": 38209,
         "shop": "АЛЛО / ALL2YOU",
         "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-ecoflow-delta-3-1024wh-1800w-efdelta3-eu.html",
-        "date": "2026-11-29",
+        "date": "2026-12-08",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-29",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "сторінка продавця",
+        "history": [
+          {
+            "uah": 44909,
+            "shop": "АЛЛО / ALL2YOU",
+            "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-ecoflow-delta-3-1024wh-1800w-efdelta3-eu.html",
+            "date": "2026-11-29",
+            "status": "in_stock",
+            "availabilityCheckedOn": "2026-11-29",
+            "availabilitySourceAge": "сторінка продавця"
+          }
+        ]
       }
     ]
   },
@@ -94,9 +105,9 @@
         "uah": 33999,
         "shop": "Rozetka",
         "url": "https://rozetka.com.ua/ua/bluetti-el100v2-eu-gy-20/p613974107/",
-        "date": "2026-12-04",
+        "date": "2026-12-08",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-12-04",
+        "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "сторінка продавця"
       }
     ]
@@ -148,7 +159,7 @@
         "date": "2026-12-04",
         "status": "out_of_stock",
         "availabilityCheckedOn": "2026-12-04",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilitySourceAge": "копія сторінки до 4 днів"
       }
     ]
   },
@@ -165,9 +176,9 @@
         "uah": 26999,
         "shop": "АЛЛО",
         "url": "https://allo.ua/ua/zarjadnye-stancii/zarjadnaja-stancija-bluetti-ac70p-1000-vt-864-vt-god-lifepo4.html",
-        "date": "2026-12-04",
+        "date": "2026-12-08",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-12-04",
+        "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "сторінка продавця"
       },
       {
@@ -441,18 +452,38 @@
         "uah": 36999,
         "shop": "Rozetka / Мережа можливостей",
         "url": "https://rozetka.com.ua/ua/626635067/p626635067/",
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-12-04",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilityCheckedOn": "2026-12-07",
+        "availabilitySourceAge": "копія сторінки до 1 днів"
       },
       {
-        "uah": 29838,
+        "uah": 28210,
         "shop": "OpenShop",
         "url": "https://openshop.ua/zaryadna-stanciya-fossibot-f1800/",
-        "date": "2026-11-28",
+        "date": "2026-12-07",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-28",
+        "availabilityCheckedOn": "2026-12-07",
+        "availabilitySourceAge": "копія сторінки до 1 днів",
+        "history": [
+          {
+            "uah": 29838,
+            "shop": "OpenShop",
+            "url": "https://openshop.ua/zaryadna-stanciya-fossibot-f1800/",
+            "date": "2026-11-28",
+            "status": "in_stock",
+            "availabilityCheckedOn": "2026-11-28",
+            "availabilitySourceAge": "сторінка продавця"
+          }
+        ]
+      },
+      {
+        "shop": "FOSSiBOT Україна",
+        "url": "https://fossi-bot.com.ua/ua/products/f1800",
+        "uah": 29999,
+        "status": "out_of_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "сторінка продавця"
       }
     ]
@@ -509,10 +540,10 @@
         "uah": 32999,
         "shop": "Rozetka / PowerReady",
         "url": "https://rozetka.com.ua/ua/639810176/p639810176/",
-        "date": "2026-11-27",
+        "date": "2026-12-07",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-11-27",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilityCheckedOn": "2026-12-07",
+        "availabilitySourceAge": "копія сторінки до 1 днів"
       }
     ]
   },
@@ -774,13 +805,24 @@
     "availabilitySourceAge": "сторінка продавця",
     "alternatives": [
       {
-        "uah": 12450,
+        "uah": 12500,
         "shop": "Rozetka",
         "url": "https://rozetka.com.ua/ua/jackery-21-0001-000213/p552592776/",
-        "date": "2026-12-03",
+        "date": "2026-12-08",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-12-03",
-        "availabilitySourceAge": "сторінка продавця"
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "сторінка продавця",
+        "history": [
+          {
+            "uah": 12450,
+            "shop": "Rozetka",
+            "url": "https://rozetka.com.ua/ua/jackery-21-0001-000213/p552592776/",
+            "date": "2026-12-03",
+            "status": "in_stock",
+            "availabilityCheckedOn": "2026-12-03",
+            "availabilitySourceAge": "сторінка продавця"
+          }
+        ]
       }
     ]
   },
@@ -865,12 +907,32 @@
     "availabilitySourceAge": "копія за день перевірки",
     "alternatives": [
       {
-        "uah": 32999,
+        "uah": 34999,
         "shop": "MTA",
         "url": "https://mta.ua/zaryadni-stancii/343644-zarjadna-stancija-anker-solix-c1000-gen-2-a17633a1",
-        "date": "2026-12-03",
+        "date": "2026-12-08",
         "status": "in_stock",
-        "availabilityCheckedOn": "2026-12-03",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "сторінка продавця",
+        "history": [
+          {
+            "uah": 32999,
+            "shop": "MTA",
+            "url": "https://mta.ua/zaryadni-stancii/343644-zarjadna-stancija-anker-solix-c1000-gen-2-a17633a1",
+            "date": "2026-12-03",
+            "status": "in_stock",
+            "availabilityCheckedOn": "2026-12-03",
+            "availabilitySourceAge": "сторінка продавця"
+          }
+        ]
+      },
+      {
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/",
+        "uah": 41499,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "сторінка продавця"
       }
     ]

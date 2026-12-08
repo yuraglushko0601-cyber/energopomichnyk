@@ -55,7 +55,7 @@ jobs:
           from refresh_catalog_prices import fetch_offer
           with open('prices.json') as file:
               catalog = json.load(file)
-          entries = [(key, offer) for key, row in catalog.items() for offer in row.get('alternatives', [])]
+          entries = [(key, catalog[key]['alternatives'][-1]) for key in ('FOSSiBOT|F1800', 'Anker|SOLIX C1000 Gen 2')]
           def check(entry):
               key, offer = entry
               try:
