@@ -46,6 +46,25 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
+      - name: Verify merchant pairs
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          from concurrent.futures import ThreadPoolExecutor
+          from refresh_catalog_prices import fetch_offer
+          def probe(row):
+              key, shop, url = row
+              try:
+                  price, status = fetch_offer(url)
+                  return 'PAIR_OK', [key, shop, url, price, status]
+              except Exception as error:
+                  detail = getattr(error, 'stderr', b'')
+                  return 'PAIR_SKIP', [key, shop, url, detail.decode(errors='replace').strip() or str(error)]
+          with ThreadPoolExecutor(max_workers=3) as runner:
+              for outcome, result in runner.map(probe, [['EcoFlow|RIVER 2 Max', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-2-max-512-vt-hod-500-vt-40522/'], ['BLUETTI|AC50P', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/'], ['BLUETTI|AC70P', 'Advanto', 'https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac70p-fe2461'], ['BLUETTI|EB55', 'Оптикс-Про', 'https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh'], ['EcoFlow|DELTA 3 Classic', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/'], ['EcoFlow|RIVER 2 Max', 'ecoflow.com.ua', 'https://ecoflow.com.ua/zariadna-stantsiia-ecoflow-river-2-max-512wh-102400mah-500w-eu-river2max/'], ['BLUETTI|AC50P', 'Bluetti.energy', 'https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593'], ['BLUETTI|AC70P', 'Foxtrot', 'https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html'], ['FOSSiBOT|F1800', 'Moto Stuff', 'https://motostuff.com.ua/ua/products/fossibot-f1800-zaryadnaya-stantsiya/'], ['BLUETTI|EB55', 'Avtolebedka', 'https://avtolebedka.com.ua/zaryadna-stanciya-bluetti-700w-eb55']]):
+                  print(outcome, json.dumps(result, ensure_ascii=False))
+          PYTHON
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Prepare static files
