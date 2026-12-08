@@ -23,6 +23,10 @@ VERIFIED_PRODUCT_URLS = {
     "FOSSiBOT|F2400": "https://fossi-bot.com.ua/ua/products/f2400",
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
+VERIFIED_ALTERNATIVE_URLS = {
+    "Anker|SOLIX C1000 Gen 2": ('https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/',),
+    "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800',),
+}
 MAX_BYTES = 1_000_000
 AVAILABILITY = {
     "InStock": "in_stock",
@@ -118,7 +122,7 @@ def refresh(key, previous, checked_on):
     if (updated["uah"], updated["status"]) != (previous["uah"], previous["status"]):
         snapshot = {field: value for field, value in previous.items() if field not in {"history", "alternatives"}}
         updated["history"] = [snapshot, *previous.get("history", [])]
-    print(f"{key}: {updated['uah']:g} грн, {updated['status']}")
+    print(f"{key} ({updated['shop']}): {updated['uah']:g} грн, {updated['status']}")
     return key, updated
 
 
@@ -128,16 +132,27 @@ def main():
     args = parser.parse_args()
     path = ROOT / "prices.json"
     original = json.loads(path.read_text(encoding="utf-8"))
-    selected = [(key, offer) for key, offer in original.items() if target(key, offer)]
+    selected = [(key, None, offer) for key, offer in original.items() if target(key, offer)]
+    selected.extend(
+        (key, index, alternative)
+        for key, offer in original.items()
+        for index, alternative in enumerate(offer.get("alternatives", []))
+        if alternative["url"] in VERIFIED_ALTERNATIVE_URLS.get(key, ())
+    )
     if not selected:
         raise SystemExit("No supported offers configured")
     checked_on = datetime.now(timezone.utc).date().isoformat()
     with ThreadPoolExecutor(max_workers=3) as workers:
-        results = dict(workers.map(lambda item: refresh(*item, checked_on), selected))
+        results = list(workers.map(lambda item: refresh(item[0], item[2], checked_on)[1], selected))
     if args.check:
-        return int(any(offer["status"] == "unknown" for offer in results.values()))
+        return int(any(offer["status"] == "unknown" for offer in results))
+    for (key, index, _), offer in zip(selected, results, strict=True):
+        if index is None:
+            original[key] = offer
+        else:
+            original[key]["alternatives"][index] = offer
     with tempfile.NamedTemporaryFile("w", dir=ROOT, encoding="utf-8", delete=False) as temporary:
-        temporary.write(json.dumps(original | results, ensure_ascii=False, indent=2) + "\n")
+        temporary.write(json.dumps(original, ensure_ascii=False, indent=2) + "\n")
     Path(temporary.name).replace(path)
     return 0
 
