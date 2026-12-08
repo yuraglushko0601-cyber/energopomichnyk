@@ -39,6 +39,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Refresh catalog prices
+        id: refresh_prices
         if: github.ref == 'refs/heads/main'
         run: |
           python3 refresh_catalog_prices.py
@@ -46,16 +47,75 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
+      - name: Verify merchant candidates
+        run: |
+          python3 - <<'PYPROBE'
+          from concurrent.futures import ThreadPoolExecutor
+          import json
+          from refresh_catalog_prices import fetch_offer
+
+          products = [
+              ('EcoFlow|RIVER 2 Max', 'Техномаркет', 'https://www.tehnomarket.ua/zaryadni-stancii/zaryadna-stanciya-ecoflow-river-2-max-500-vt-512-vtgod-lifepo4-river2max.html'),
+              ('Jackery|Explorer 300 Plus', 'MG Energy', 'https://mgenergy.com.ua/zariadni-stantsii/portatyvni-zariadni-stantsii/zariadnaia-stantsyia-jackery-explorer-300-plus'),
+              ('Jackery|Explorer 300 Plus', 'Power Solutions', 'https://www.powersol.com.ua/product/jackery-explorer-300-plus-portativnaya-elestrostancziya-288-vt%C2%B7ch-300-vt/'),
+              ('Jackery|Explorer 300 Plus', 'Quanta', 'https://quanta.com.ua/product/zariadna-stantsiia-jackery-explorer-300-plus-21-0001-21-0001-0000'),
+              ('EcoFlow|RIVER 3 Plus', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-3-plus-286-vt-hod-600-vt-40526/'),
+              ('EcoFlow|RIVER 3 Plus', 'Foxtrot', 'https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_ecoflow-zaryadna-portativna-elektrostanciya-efriver3plus-eu-cbox.html'),
+              ('EcoFlow|RIVER 3 Plus', 'Telemart', 'https://telemart.ua/ua/products/ecoflow-river-3-plus-600w-286wh/'),
+              ('EcoFlow|RIVER 3 Plus', 'Komarov', 'https://komarov.com.ua/zariadna-stantsiiaecoflow-river-3-plus'),
+              ('EcoFlow|RIVER 3 Plus', 'Tools.net.ua', 'https://tools.net.ua/zaryadna-stanciya-ecoflow-river-3-plus-efriver3plus-eu-cbox'),
+              ('FOSSiBOT|F1800', 'TEHNOSHOK', 'https://tehnoshok.com.ua/zariadnaia-stantsyia-fossibot-f1800/'),
+          ]
+          def probe(product):
+              try:
+                  price, status = fetch_offer(product[2])
+                  print('PAIR_OK', json.dumps([*product, price, status], ensure_ascii=False))
+              except Exception as error:
+                  print('PAIR_SKIP', product[1], error, getattr(error, 'stderr', b'').decode(errors='replace').strip())
+
+          with ThreadPoolExecutor(max_workers=3) as workers:
+              list(workers.map(probe, products))
+          PYPROBE
       - name: Setup Pages
+        id: pages_setup
         uses: actions/configure-pages@v5
       - name: Prepare static files
+        id: pages_package
         run: |
           mkdir -p _site
           cp index.html prices.json offers.json _site/
       - name: Upload artifact
+        id: pages_upload
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Summarize refresh and deployment
+        if: ${{ always() }}
+        env:
+          REFRESH: ${{ steps.refresh_prices.outcome }}
+          SETUP: ${{ steps.pages_setup.outcome }}
+          PACKAGE: ${{ steps.pages_package.outcome }}
+          UPLOAD: ${{ steps.pages_upload.outcome }}
+          DEPLOYMENT: ${{ steps.deployment.outcome }}
+        run: |
+          label() {
+            case "$1" in
+              success) echo "виконано" ;;
+              failure) echo "помилка" ;;
+              cancelled) echo "скасовано" ;;
+              *) echo "пропущено" ;;
+            esac
+          }
+          {
+            echo '### Публікація сайту'
+            echo
+            echo "- Оновлення каталогу: $(label "$REFRESH")"
+            echo "- Налаштування GitHub Pages: $(label "$SETUP")"
+            echo "- Підготовка файлів: $(label "$PACKAGE")"
+            echo "- Завантаження файлів для публікації: $(label "$UPLOAD")"
+            echo "- Розгортання на GitHub Pages: $(label "$DEPLOYMENT")"
+          } >> "$GITHUB_STEP_SUMMARY"

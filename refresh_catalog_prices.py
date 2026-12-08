@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -130,8 +131,41 @@ def refresh(key, previous, checked_on):
         snapshot = {field: value for field, value in previous.items() if field not in {"history", "alternatives"}}
         updated["history"] = [snapshot, *previous.get("history", [])]
     print(f"{key} ({updated['shop']}): {updated['uah']:g} грн, {updated['status']}")
-    return key, updated
+    return updated
 
+
+def report_refresh(selected, results):
+    failures = []
+    price_changes = 0
+    stock_changes = 0
+    for (key, _, previous), updated in zip(selected, results, strict=True):
+        if updated["status"] == "unknown":
+            failures.append(f"{key.replace('|', ' ')} ({updated['shop']})")
+        price_changes += updated["uah"] != previous["uah"]
+        stock_changes += updated["status"] != previous["status"]
+
+    lines = [
+        "### Перевірка цін і наявності",
+        "",
+        f"- Пропозицій перевірено: {len(results)}",
+        f"- Дані отримано: {len(results) - len(failures)}",
+        f"- Дані не отримано: {len(failures)}",
+        f"- Змінилася ціна: {price_changes}",
+        f"- Змінився статус наявності: {stock_changes}",
+    ]
+    if failures:
+        lines.extend([
+            "",
+            "Останню відому ціну збережено. Наявність не підтверджено.",
+            "",
+            *(f"- {offer}" for offer in failures),
+        ])
+
+    summary = "\n".join(lines)
+    print(summary)
+    if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(summary_path).open("a", encoding="utf-8") as output:
+            output.write(f"{summary}\n")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -150,7 +184,8 @@ def main():
         raise SystemExit("No supported offers configured")
     checked_on = datetime.now(timezone.utc).date().isoformat()
     with ThreadPoolExecutor(max_workers=3) as workers:
-        results = list(workers.map(lambda item: refresh(item[0], item[2], checked_on)[1], selected))
+        results = list(workers.map(lambda item: refresh(item[0], item[2], checked_on), selected))
+    report_refresh(selected, results)
     if args.check:
         return int(any(offer["status"] == "unknown" for offer in results))
     for (key, index, _), offer in zip(selected, results, strict=True):
