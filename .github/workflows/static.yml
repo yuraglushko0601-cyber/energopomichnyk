@@ -55,16 +55,18 @@ jobs:
           from refresh_catalog_prices import fetch_offer
 
           products = [
-              ('EcoFlow|RIVER 2 Max', 'Техномаркет', 'https://www.tehnomarket.ua/zaryadni-stancii/zaryadna-stanciya-ecoflow-river-2-max-500-vt-512-vtgod-lifepo4-river2max.html'),
-              ('Jackery|Explorer 300 Plus', 'MG Energy', 'https://mgenergy.com.ua/zariadni-stantsii/portatyvni-zariadni-stantsii/zariadnaia-stantsyia-jackery-explorer-300-plus'),
-              ('Jackery|Explorer 300 Plus', 'Power Solutions', 'https://www.powersol.com.ua/product/jackery-explorer-300-plus-portativnaya-elestrostancziya-288-vt%C2%B7ch-300-vt/'),
-              ('Jackery|Explorer 300 Plus', 'Quanta', 'https://quanta.com.ua/product/zariadna-stantsiia-jackery-explorer-300-plus-21-0001-21-0001-0000'),
-              ('EcoFlow|RIVER 3 Plus', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-3-plus-286-vt-hod-600-vt-40526/'),
-              ('EcoFlow|RIVER 3 Plus', 'Foxtrot', 'https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_ecoflow-zaryadna-portativna-elektrostanciya-efriver3plus-eu-cbox.html'),
-              ('EcoFlow|RIVER 3 Plus', 'Telemart', 'https://telemart.ua/ua/products/ecoflow-river-3-plus-600w-286wh/'),
-              ('EcoFlow|RIVER 3 Plus', 'Komarov', 'https://komarov.com.ua/zariadna-stantsiiaecoflow-river-3-plus'),
-              ('EcoFlow|RIVER 3 Plus', 'Tools.net.ua', 'https://tools.net.ua/zaryadna-stanciya-ecoflow-river-3-plus-efriver3plus-eu-cbox'),
-              ('FOSSiBOT|F1800', 'TEHNOSHOK', 'https://tehnoshok.com.ua/zariadnaia-stantsyia-fossibot-f1800/'),
+              ('EcoFlow|RIVER 2 Max', 'Prom.ua / Linka', 'https://prom.ua/ua/m8482438170727610035-zaryadnaya-stantsiya-ecoflow.html'),
+              ('EcoFlow|RIVER 2 Max', 'Linka', 'https://linka.com.ua/p2933510342-zaryadnaya-stantsiya-ecoflow.html'),
+              ('EcoFlow|RIVER 2 Max', 'Prom.ua / MarketA', 'https://prom.ua/ua/m-2905644824394519339-zaryadnaya-stantsiya-ecoflow.html'),
+              ('EcoFlow|RIVER 2 Pro', 'Техномаркет', 'https://www.tehnomarket.ua/zaryadni-stancii/zaryadna-stanciya-ecoflow-river-2-pro-800-vt-768-vtgod-lifepo4-river2pro.html'),
+              ('EcoFlow|RIVER 2 Pro', 'G-Store', 'https://g-store.com.ua/zaryadna-stanciya-ecoflow-river-2-pro-768-vt%C2%B7chas/'),
+              ('BLUETTI|EB3A', 'Lifovolt', 'https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-eb3a-268-vt-hod-600-vt-40544/'),
+              ('BLUETTI|EB3A', 'Дзвінок', 'https://dzvinok.ua/zaryadna-stantsiya-bluetti-eb3a-600w-268wh-lifepo4.html'),
+              ('BLUETTI|EB3A', 'Vodafone', 'https://vf.in.ua/shop/ua/catalog/product/view/id/51390/s/portativna-zaryadna-stanciya-bluetti-eb3a-600w-268wh-150266/category/1270/'),
+              ('Jackery|Explorer 300 Plus', 'SEREN', 'https://seren.com.ua/product/zariadna-stantsiia-jackery-explorer-300-plus-21-0001-21-0001-0000'),
+              ('Jackery|Explorer 300 Plus', 'ТехноЮг', 'https://technouz.com.ua/product/27737'),
+              ('Jackery|Explorer 300 Plus', 'MobilePlanet', 'https://mobileplanet.ua/ua/jackery-explorer-300-plus-21-0001-000010-336174'),
+              ('Jackery|Explorer 300 Plus', 'Епіцентр', 'https://epicentrk.ua/ua/shop/mplc-zaradna-stancia-jackery-explorer-300-plus-300w-288wh-lifepo4-31272825-1f0ecad4-c175-6c7c-b59f-295f2a1b6aa0.html'),
           ]
           def probe(product):
               try:

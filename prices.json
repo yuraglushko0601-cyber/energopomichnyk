@@ -356,7 +356,27 @@
     "date": "2026-11-29",
     "status": "expected",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "uah": 19999.0,
+        "shop": "Komarov",
+        "url": "https://komarov.com.ua/zariadna-stantsiiaecoflow-river-3-plus",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
+        "uah": 21799.0,
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-3-plus-286-vt-hod-600-vt-40526/",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "EcoFlow|RIVER 260 Gen4": {
     "uah": 15999,

@@ -26,6 +26,10 @@ VERIFIED_PRODUCT_URLS = {
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
 VERIFIED_ALTERNATIVE_URLS = {
+    "EcoFlow|RIVER 3 Plus": (
+        "https://komarov.com.ua/zariadna-stantsiiaecoflow-river-3-plus",
+        "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-3-plus-286-vt-hod-600-vt-40526/",
+    ),
     "Jackery|Explorer 300 Plus": ('https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html',),
     "BLUETTI|AC70P": ('https://bluetti.energy/zaryadna-stantsiya-bluetti-ac70p-864wh-1000w-eu-1242417',),
     "EcoFlow|DELTA 3 Classic": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/',),
@@ -120,7 +124,10 @@ def refresh(key, previous, checked_on):
         updated["stockCheckNote"] = (
             f"Наявність не підтверджено {checked_on}. Збережено останню відому ціну."
         )
-        print(f"{key}: {error}")
+        detail = str(error)
+        if isinstance(error, subprocess.CalledProcessError) and error.stderr:
+            detail = error.stderr.decode("utf-8", errors="replace").strip()
+        print(f"{key} ({updated['shop']}): {detail}")
     else:
         updated.update(date=checked_on, availabilityCheckedOn=checked_on,
                        availabilitySourceAge="структуровані дані сторінки")
@@ -166,6 +173,7 @@ def report_refresh(selected, results):
     if summary_path := os.environ.get("GITHUB_STEP_SUMMARY"):
         with Path(summary_path).open("a", encoding="utf-8") as output:
             output.write(f"{summary}\n")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
