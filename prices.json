@@ -164,7 +164,7 @@
       {
         "shop": "Lifovolt",
         "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/",
-        "uah": 34899,
+        "uah": 34899.0,
         "status": "in_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
@@ -173,13 +173,13 @@
     ]
   },
   "BLUETTI|AC70P": {
-    "uah": 26999,
+    "uah": 26999.0,
     "shop": "Foxtrot",
     "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
-    "date": "2026-11-29",
+    "date": "2026-12-08",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
+    "availabilityCheckedOn": "2026-12-08",
+    "availabilitySourceAge": "структуровані дані сторінки",
     "alternatives": [
       {
         "uah": 26999,
@@ -211,13 +211,13 @@
     "availabilitySourceAge": "копія за день перевірки"
   },
   "BLUETTI|AC50P": {
-    "uah": 19999,
+    "uah": 19999.0,
     "shop": "Bluetti.energy",
     "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
-    "date": "2026-11-29",
+    "date": "2026-12-08",
     "status": "in_stock",
-    "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця",
+    "availabilityCheckedOn": "2026-12-08",
+    "availabilitySourceAge": "структуровані дані сторінки",
     "alternatives": [
       {
         "uah": 21700,
@@ -231,7 +231,7 @@
       {
         "shop": "Lifovolt",
         "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/",
-        "uah": 20499,
+        "uah": 20499.0,
         "status": "in_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
@@ -287,7 +287,7 @@
       {
         "shop": "Lifovolt",
         "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-2-max-512-vt-hod-500-vt-40522/",
-        "uah": 24699,
+        "uah": 24699.0,
         "status": "in_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
@@ -1051,7 +1051,7 @@
       {
         "shop": "Оптикс-Про",
         "url": "https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh",
-        "uah": 44500,
+        "uah": 44500.0,
         "status": "in_stock",
         "date": "2026-12-08",
         "availabilityCheckedOn": "2026-12-08",
