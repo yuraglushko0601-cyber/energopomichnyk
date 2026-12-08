@@ -160,6 +160,15 @@
         "status": "out_of_stock",
         "availabilityCheckedOn": "2026-12-04",
         "availabilitySourceAge": "копія сторінки до 4 днів"
+      },
+      {
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/",
+        "uah": 34899,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },
@@ -218,6 +227,15 @@
         "status": "out_of_stock",
         "availabilityCheckedOn": "2026-11-29",
         "availabilitySourceAge": "сторінка продавця"
+      },
+      {
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/",
+        "uah": 20499,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },
@@ -264,7 +282,18 @@
     "date": "2026-11-29",
     "status": "in_stock",
     "availabilityCheckedOn": "2026-11-29",
-    "availabilitySourceAge": "сторінка продавця"
+    "availabilitySourceAge": "сторінка продавця",
+    "alternatives": [
+      {
+        "shop": "Lifovolt",
+        "url": "https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-2-max-512-vt-hod-500-vt-40522/",
+        "uah": 24699,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "EcoFlow|DELTA 2 Max": {
     "uah": 55999,
@@ -1015,6 +1044,17 @@
         "date": "2026-12-07",
         "status": "in_stock",
         "availabilityCheckedOn": "2026-12-07",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ],
+    "alternatives": [
+      {
+        "shop": "Оптикс-Про",
+        "url": "https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh",
+        "uah": 44500,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]

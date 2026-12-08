@@ -13,6 +13,8 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 HOST = "advanto.com.ua"
 VERIFIED_PRODUCT_URLS = {
+    "BLUETTI|AC70P": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
+    "BLUETTI|AC50P": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac50p-504wh-700w-eu-1416593",
     "Jackery|Explorer 300 Plus": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-jackery-explorer-300-plus-21-0001-000010",
     "Anker|535 PowerHouse": "https://atl.ua/ua/product/zaryadnaya-stanciya-anker-powerhouse-535-512wh-500w-a1751311-113626",
     "BLUETTI|AC60": "https://icenter.in.ua/gadzheti-i-drugoe-381/zaryadni-stanciyi/zaryadna-stantsiya-bluetti-ac60-600w-403wh",
@@ -24,6 +26,10 @@ VERIFIED_PRODUCT_URLS = {
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
 VERIFIED_ALTERNATIVE_URLS = {
+    "EcoFlow|DELTA 3 Classic": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/',),
+    "BLUETTI|EB55": ('https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh',),
+    "BLUETTI|AC50P": ('https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/',),
+    "EcoFlow|RIVER 2 Max": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-river-2-max-512-vt-hod-500-vt-40522/',),
     "Anker|SOLIX C1000 Gen 2": ('https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/',),
     "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800',),
 }
