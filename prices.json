@@ -177,7 +177,7 @@
     "shop": "Foxtrot",
     "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
     "date": "2026-12-08",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-12-08",
     "availabilitySourceAge": "структуровані дані сторінки",
     "alternatives": [
@@ -205,6 +205,18 @@
         "uah": 24999.0,
         "status": "in_stock",
         "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ],
+    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 26999.0,
+        "shop": "Foxtrot",
+        "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
+        "date": "2026-12-08",
+        "status": "in_stock",
         "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
