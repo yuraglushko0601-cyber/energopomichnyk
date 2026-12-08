@@ -198,6 +198,15 @@
         "status": "in_stock",
         "availabilityCheckedOn": "2026-11-30",
         "availabilitySourceAge": "сторінка продавця"
+      },
+      {
+        "shop": "Bluetti.energy",
+        "url": "https://bluetti.energy/zaryadna-stantsiya-bluetti-ac70p-864wh-1000w-eu-1242417",
+        "uah": 24999,
+        "status": "in_stock",
+        "date": "2026-12-08",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
       }
     ]
   },

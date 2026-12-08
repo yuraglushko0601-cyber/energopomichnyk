@@ -26,6 +26,7 @@ VERIFIED_PRODUCT_URLS = {
     "FOSSiBOT|F1200": "https://fossi-bot.com.ua/ua/products/f1200",
 }
 VERIFIED_ALTERNATIVE_URLS = {
+    "BLUETTI|AC70P": ('https://bluetti.energy/zaryadna-stantsiya-bluetti-ac70p-864wh-1000w-eu-1242417',),
     "EcoFlow|DELTA 3 Classic": ('https://lifovolt.com/uk/product/zariadna-stantsiia-ecoflow-delta-3-classic-1024-vt-hod-1800-vt-40533/',),
     "BLUETTI|EB55": ('https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh',),
     "BLUETTI|AC50P": ('https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/',),
