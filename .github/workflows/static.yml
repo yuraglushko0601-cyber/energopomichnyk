@@ -46,6 +46,25 @@ jobs:
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh catalog prices" -- prices.json
             git push origin HEAD:refs/heads/main
           fi
+      - name: Verify merchant pairs
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          from concurrent.futures import ThreadPoolExecutor
+          from refresh_catalog_prices import fetch_offer
+          def probe(row):
+              key, shop, url = row
+              try:
+                  price, status = fetch_offer(url)
+                  return 'PAIR_OK', [key, shop, url, price, status]
+              except Exception as error:
+                  detail = getattr(error, 'stderr', b'')
+                  return 'PAIR_SKIP', [key, shop, url, detail.decode(errors='replace').strip() or str(error)]
+          with ThreadPoolExecutor(max_workers=3) as runner:
+              for outcome, result in runner.map(probe, [['EcoFlow|RIVER 2 Max', 'Техно Їж', 'https://ti.ua/ua/zaryadnaya-stantsiya-ecoflow-river-2-max-512-vt-ch.html'], ['EcoFlow|RIVER 2 Max', 'КТС', 'https://r.ktc.ua/goods/river_2_max.html'], ['FOSSiBOT|F1800', 'МОТОБЛОК', 'https://www.motoblok.biz/ua/catalog/14543/zaryadni-stanciyi/87767/zaryadna-stanciya-fossibot-f1800.html'], ['FOSSiBOT|F1800', 'GURKIT', 'https://gurkit.ua/ru/product/87541/zaryadnaya-stanciya-fossibot-f1800.html'], ['FOSSiBOT|F1800', 'FOSSIBOTUA', 'https://fossibot.pp.ua/product/20377753-zaryadna-stantsiya-fossibot.html'], ['BLUETTI|EB55', 'LinksMarket', 'https://linksmarket.com.ua/zaryadna-stantsya-bluetti-poweroak-eb55-700-vt-537-vtgod/p1480/'], ['Jackery|Explorer 300 Plus', 'MG Energy', 'https://mgenergy.com.ua/zariadni-stantsii/portatyvni-zariadni-stantsii/zariadnaia-stantsyia-jackery-explorer-300-plus'], ['Jackery|Explorer 300 Plus', 'Prom.ua', 'https://prom.ua/ua/p2520092867-zaryadna-stantsiya-jackery.html']]):
+                  print(outcome, json.dumps(result, ensure_ascii=False))
+          PYTHON
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Prepare static files
