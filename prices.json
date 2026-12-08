@@ -1097,9 +1097,21 @@
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
     "date": "2026-12-08",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-12-08",
-    "availabilitySourceAge": "структуровані дані сторінки"
+    "availabilitySourceAge": "структуровані дані сторінки",
+    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 95000.0,
+        "shop": "Оптикс-Про",
+        "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-ac200p",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "BLUETTI|AC180T (2 батареї)": {
     "uah": 26884.39,
@@ -1169,9 +1181,21 @@
     "shop": "Оптикс-Про",
     "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
     "date": "2026-12-08",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-12-08",
-    "availabilitySourceAge": "структуровані дані сторінки"
+    "availabilitySourceAge": "структуровані дані сторінки",
+    "stockCheckNote": "Наявність не підтверджено 2026-12-08. Збережено останню відому ціну.",
+    "history": [
+      {
+        "uah": 40000.0,
+        "shop": "Оптикс-Про",
+        "url": "https://www.optics-pro.com.ua/ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-poweroak-eb70-1000w-716wh",
+        "date": "2026-12-08",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-08",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      }
+    ]
   },
   "Jackery|Explorer 500 (EU)": {
     "uah": 28286.9,
