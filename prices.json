@@ -624,13 +624,13 @@
         "availabilitySourceAge": "копія сторінки до 1 днів"
       },
       {
-        "uah": 28210,
+        "uah": 27560.0,
         "shop": "OpenShop",
         "url": "https://openshop.ua/zaryadna-stanciya-fossibot-f1800/",
-        "date": "2026-12-07",
-        "status": "unknown",
-        "availabilityCheckedOn": "2026-12-07",
-        "availabilitySourceAge": "копія сторінки до 1 днів",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "сторінка продавця",
         "history": [
           {
             "uah": 28210,
@@ -650,8 +650,7 @@
             "availabilityCheckedOn": "2026-11-28",
             "availabilitySourceAge": "сторінка продавця"
           }
-        ],
-        "stockCheckNote": "Наявність не підтверджено 2026-12-10. Збережено останню відому ціну."
+        ]
       },
       {
         "shop": "FOSSiBOT Україна",

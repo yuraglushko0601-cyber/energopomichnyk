@@ -49,10 +49,9 @@ VERIFIED_ALTERNATIVE_URLS = {
     "BLUETTI|EB55": ('https://www.optics-pro.com.ua/zaryadnye-stancii/zaryadnaya-stanciya-bluetti-eb55-537wh',),
     "BLUETTI|AC50P": ('https://lifovolt.com/uk/product/zariadna-stantsiia-bluetti-ac50p-504-vt-hod-700-vt-40545/',),
     "Anker|SOLIX C1000 Gen 2": ('https://lifovolt.com/uk/product/zariadna-stantsiia-anker-solix-c1000-gen-2-1024-vt-hod-2000-vt-40571/',),
-    "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800', 'https://www.motoblok.biz/ua/catalog/14543/zaryadni-stanciyi/87767/zaryadna-stanciya-fossibot-f1800.html', 'https://openshop.ua/zaryadna-stanciya-fossibot-f1800/',),
+    "FOSSiBOT|F1800": ('https://fossi-bot.com.ua/ua/products/f1800', 'https://www.motoblok.biz/ua/catalog/14543/zaryadni-stanciyi/87767/zaryadna-stanciya-fossibot-f1800.html',),
 }
 MARKETPLACE_SELLERS = {
-    "https://openshop.ua/zaryadna-stanciya-fossibot-f1800/": 'Карамба',
     "https://prom.ua/ua/m8482438170727610035-zaryadnaya-stantsiya-ecoflow.html": 'Linka - для зв’язку, інтернету та автономності',
     "https://prom.ua/ua/m-98624899927195772-zaryadnaya-stantsiya-bluetti.html": 'ECO-X',
     "https://prom.ua/ua/m5758488365455486446-portativnaya-zaryadnaya-stantsiya.html": '"Твій Дім" - Інтернет-гіпермаркет',
