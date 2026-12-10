@@ -1,6 +1,6 @@
 {
   "EcoFlow|DELTA 3": {
-    "uah": 32599.0,
+    "uah": 31499.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
     "date": "2026-12-10",
@@ -8,6 +8,15 @@
     "availabilityCheckedOn": "2026-12-10",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 32599.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 32999,
         "shop": "Advanto",
@@ -42,7 +51,7 @@
     ]
   },
   "BLUETTI|AC180P": {
-    "uah": 36099.0,
+    "uah": 34499.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
     "date": "2026-12-10",
@@ -50,6 +59,15 @@
     "availabilityCheckedOn": "2026-12-10",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 36099.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-ac180p-1875d5",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 37799,
         "shop": "Advanto",
@@ -62,7 +80,7 @@
     ]
   },
   "EcoFlow|DELTA 3 Max": {
-    "uah": 51699.0,
+    "uah": 50399.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
     "date": "2026-12-10",
@@ -70,6 +88,15 @@
     "availabilityCheckedOn": "2026-12-10",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 51699.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-max-fd3m-g-eu-cbox-864c0a",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 53499,
         "shop": "Advanto",
@@ -82,7 +109,7 @@
     ]
   },
   "BLUETTI|Elite 100 V2": {
-    "uah": 30899.0,
+    "uah": 28999.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
     "date": "2026-12-10",
@@ -90,6 +117,15 @@
     "availabilityCheckedOn": "2026-12-10",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 30899.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/zaryadna-stantsiya-bluetti-elite-100-v2-04f236",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 29999,
         "shop": "Advanto",
@@ -113,7 +149,7 @@
     ]
   },
   "EcoFlow|DELTA 2": {
-    "uah": 31499.0,
+    "uah": 30399.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
     "date": "2026-12-10",
@@ -121,6 +157,15 @@
     "availabilityCheckedOn": "2026-12-10",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 31499.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/ecoflow-delta-2-eu-235c1c",
+        "date": "2026-12-10",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-10",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 31799,
         "shop": "Advanto",
