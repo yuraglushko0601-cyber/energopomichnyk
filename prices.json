@@ -1,6 +1,6 @@
 {
   "EcoFlow|DELTA 3": {
-    "uah": 31499.0,
+    "uah": 31299.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
     "date": "2026-12-16",
@@ -8,6 +8,15 @@
     "availabilityCheckedOn": "2026-12-16",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 31499.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/zaryadna-stantsiya-ecoflow-delta-3-91c5ef",
+        "date": "2026-12-16",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-16",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 32599.0,
         "shop": "Advanto",
@@ -268,7 +277,7 @@
     ]
   },
   "EcoFlow|DELTA 3 Classic": {
-    "uah": 29199.0,
+    "uah": 28999.0,
     "shop": "Advanto",
     "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
     "date": "2026-12-16",
@@ -276,6 +285,15 @@
     "availabilityCheckedOn": "2026-12-16",
     "availabilitySourceAge": "структуровані дані сторінки",
     "history": [
+      {
+        "uah": 29199.0,
+        "shop": "Advanto",
+        "url": "https://advanto.com.ua/product/ecoflow-delta-3-classic-eu-version-efdelta3c-eu-cbox-l-ecoflow-delta-3-bac917",
+        "date": "2026-12-16",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-16",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
       {
         "uah": 29299.0,
         "shop": "Advanto",
@@ -339,7 +357,7 @@
     "shop": "Foxtrot",
     "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
     "date": "2026-12-16",
-    "status": "in_stock",
+    "status": "unknown",
     "availabilityCheckedOn": "2026-12-16",
     "availabilitySourceAge": "структуровані дані сторінки",
     "alternatives": [
@@ -394,6 +412,15 @@
     ],
     "history": [
       {
+        "uah": 24999.0,
+        "shop": "Foxtrot",
+        "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
+        "date": "2026-12-16",
+        "status": "in_stock",
+        "availabilityCheckedOn": "2026-12-16",
+        "availabilitySourceAge": "структуровані дані сторінки"
+      },
+      {
         "uah": 26999.0,
         "shop": "Foxtrot",
         "url": "https://www.foxtrot.com.ua/uk/shop/portativniye_zaryadniye_stancii_bluetti_ac70p_1000w_864wh_lifepo4_portable_power_station.html",
@@ -440,7 +467,8 @@
         "availabilityCheckedOn": "2026-12-08",
         "availabilitySourceAge": "структуровані дані сторінки"
       }
-    ]
+    ],
+    "stockCheckNote": "Наявність не підтверджено 2026-12-16. Збережено останню відому ціну."
   },
   "BLUETTI|Elite 200 V2": {
     "uah": 64999,
@@ -1100,11 +1128,20 @@
         "shop": "Prom.ua",
         "url": "https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html",
         "uah": 22288.0,
-        "status": "in_stock",
+        "status": "unknown",
         "date": "2026-12-16",
         "availabilityCheckedOn": "2026-12-16",
         "availabilitySourceAge": "структуровані дані сторінки",
         "history": [
+          {
+            "shop": "Prom.ua",
+            "url": "https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html",
+            "uah": 22288.0,
+            "status": "in_stock",
+            "date": "2026-12-16",
+            "availabilityCheckedOn": "2026-12-16",
+            "availabilitySourceAge": "структуровані дані сторінки"
+          },
           {
             "shop": "Prom.ua",
             "url": "https://prom.ua/ua/m-1196428183872870271-zaryadnaya-stantsiya-jackery.html",
@@ -1114,7 +1151,8 @@
             "availabilityCheckedOn": "2026-12-08",
             "availabilitySourceAge": "структуровані дані сторінки"
           }
-        ]
+        ],
+        "stockCheckNote": "Наявність не підтверджено 2026-12-16. Збережено останню відому ціну."
       }
     ]
   },
